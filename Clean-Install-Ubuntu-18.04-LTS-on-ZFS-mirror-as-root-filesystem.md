@@ -24,12 +24,34 @@ My Setup for this guide:
     * One Sandisk Ultra 32GB usb-stick
     * One Samsung portable dvd-rw device
 
+***
 
-<a target="_blank" rel="noopener noreferrer" href="https://i.imgur.com/0onOQEE.jpg">
-<img src="https://i.imgur.com/0onOQEE.jpg" width="252" height="189>
+<a href="../images/howto_zfs/IMG_0904_25.jpg">
+<img src="../images/howto_zfs/IMG_0904_25.jpg" width="252" height="189 />
+</a>
+<a href="../images/howto_zfs/IMG_0906_25.jpg">
+<img src="../images/howto_zfs/IMG_0906_25.jpg" width="252" height="189 />
+</a>
+<a href="../images/howto_zfs/IMG_0915_25.jpg">
+<img src="../images/howto_zfs/IMG_0915_25.jpg" width="252" height="189 />
+</a>
+<a href="../images/howto_zfs/IMG_0920_25.jpg">
+<img src="../images/howto_zfs/IMG_0920_25.jpg" width="252" height="189 />
+</a>
+<a href="../images/howto_zfs/IMG_0922_25.jpg">
+<img src="../images/howto_zfs/IMG_0922_25.jpg" width="252" height="189 />
 </a>
 
 
+***
+
+
+Plug your usb-stick and your usb dvd in the machine and boot from the dvd...
+and start the Ubuntu installation...
+
+<a href="../images/howto_zfs/IMG_0927_25.jpg">
+<img src="../images/howto_zfs/IMG_0927_25.jpg" width="252" height="189 />
+</a>
 
 More to come here...
 
