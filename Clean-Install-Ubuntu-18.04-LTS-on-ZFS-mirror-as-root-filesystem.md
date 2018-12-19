@@ -25,6 +25,7 @@ My Setup for this guide:
     * One Samsung portable dvd-rw device
 
 ***
+
 <a href="images/howto_zfs/IMG_0904_25.jpg">
 <img src="images/howto_zfs/IMG_0904_25.jpg" width="252" height="189">
 </a>
@@ -40,6 +41,7 @@ My Setup for this guide:
 <a href="images/howto_zfs/IMG_0922_25.jpg">
 <img src="images/howto_zfs/IMG_0922_25.jpg" width="252" height="189">
 </a>
+
 ***
 
 Plug your usb-stick and your usb dvd in the machine and boot from the dvd...
