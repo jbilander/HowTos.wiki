@@ -26,22 +26,11 @@ My Setup for this guide:
 
 ***
 
-<a href="images/howto_zfs/IMG_0904_25.jpg">
-<img src="images/howto_zfs/IMG_0904_25.jpg" width="252" height="189>
-</a>
-<a href="images/howto_zfs/IMG_0906_25.jpg">
-<img src="images/howto_zfs/IMG_0906_25.jpg" width="252" height="189>
-</a>
-<a href="images/howto_zfs/IMG_0915_25.jpg">
-<img src="images/howto_zfs/IMG_0915_25.jpg" width="252" height="189>
-</a>
-<a href="images/howto_zfs/IMG_0920_25.jpg">
-<img src="images/howto_zfs/IMG_0920_25.jpg" width="252" height="189>
-</a>
-<a href="images/howto_zfs/IMG_0922_25.jpg">
-<img src="images/howto_zfs/IMG_0922_25.jpg" width="252" height="189>
-</a>
-
+<img src="images/howto_zfs/IMG_0904_25.jpg" width="252" height="189">
+<img src="images/howto_zfs/IMG_0906_25.jpg" width="252" height="189">
+<img src="images/howto_zfs/IMG_0915_25.jpg" width="252" height="189">
+<img src="images/howto_zfs/IMG_0920_25.jpg" width="252" height="189">
+<img src="images/howto_zfs/IMG_0922_25.jpg" width="252" height="189">
 
 ***
 
@@ -49,9 +38,7 @@ My Setup for this guide:
 Plug your usb-stick and your usb dvd in the machine and boot from the dvd...
 and start the Ubuntu installation...
 
-<a href="images/howto_zfs/IMG_0927_25.jpg">
-<img src="images/howto_zfs/IMG_0927_25.jpg" width="252" height="189>
-</a>
+<img src="images/howto_zfs/IMG_0927_25.jpg" width="252" height="189">
 
 More to come here...
 
