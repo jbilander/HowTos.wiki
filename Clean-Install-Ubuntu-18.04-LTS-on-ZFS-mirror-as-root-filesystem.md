@@ -24,7 +24,7 @@ My Setup for this guide:
     * One Sandisk Ultra 32GB usb-stick
     * One Samsung portable dvd-rw device
 
-
+![My disks](https://imgur.com/0onOQEE)
 
 More to come here...
 
