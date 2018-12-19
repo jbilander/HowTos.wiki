@@ -25,8 +25,9 @@ My Setup for this guide:
     * One Samsung portable dvd-rw device
 
 ***
-
+<a href="images/howto_zfs/IMG_0904_25.jpg" target="_blank">
 <img src="images/howto_zfs/IMG_0904_25.jpg" width="252" height="189">
+</a>
 <img src="images/howto_zfs/IMG_0906_25.jpg" width="252" height="189">
 <img src="images/howto_zfs/IMG_0915_25.jpg" width="252" height="189">
 <img src="images/howto_zfs/IMG_0920_25.jpg" width="252" height="189">
