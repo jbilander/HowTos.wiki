@@ -99,7 +99,106 @@ Plug your usb-stick and your usb-dvd-drive in the machine and boot from the Ubun
 <img src="images/howto_zfs/IMG_0958_25.jpg" width="252" height="189">
 </a>
 
-Ok, installation done lets start installing ZFS and configure our system...
+***
+
+Ok, installation done and system rebooted from the usb-stick!, now lets start installing ZFS and configure our system...
+
+I will do this from a client using ssh, but you can do it from the console as well:
+
+First get a sudo root shell:
+
+    jbilander@zeus:~$ sudo -s
+    [sudo] password for jbilander:
+    root@zeus:~#
+
+Run update:
+
+    root@zeus:~# apt update
+    Hit:1 http://security.ubuntu.com/ubuntu bionic-security InRelease
+    Hit:2 http://archive.ubuntu.com/ubuntu bionic InRelease
+    Hit:3 http://archive.ubuntu.com/ubuntu bionic-updates InRelease
+    Hit:4 http://archive.ubuntu.com/ubuntu bionic-backports InRelease
+    Reading package lists... Done
+    Building dependency tree
+    Reading state information... Done
+    151 packages can be upgraded. Run 'apt list --upgradable' to see them.
+    root@zeus:~#
+
+Run upgrade: 
+
+Please note that unattended-upgrade might be running, so let it finish or turn it off...
+
+    root@zeus:~# apt upgrade
+    E: Could not get lock /var/lib/dpkg/lock - open (11: Resource temporarily unavailable)
+    E: Unable to lock the administration directory (/var/lib/dpkg/), is another process using it?
+
+Ok, lets turn unattended-upgr off, 
+
+    root@zeus:~# vi /etc/apt/apt.conf.d/20auto-upgrades
+
+Once you have the file opened, switch off the Update-Package-Lists directive from 1 to 0 as shown below:
+
+    APT::Periodic::Update-Package-Lists "1";
+    APT::Periodic::Unattended-Upgrade "0";
+
+And a reboot after that:
+
+    root@zeus:~# reboot
+
+Now do the upgrade:
+
+    root@zeus:~# apt upgrade
+    Reading package lists... Done
+    Building dependency tree
+    Reading state information... Done
+    Calculating upgrade... Done
+    The following packages were automatically installed and are no longer required:
+      linux-headers-4.15.0-20 linux-headers-4.15.0-20-generic linux-image-4.15.0-20-generic linux-modules-4.15.0-20-generic
+      linux-modules-extra-4.15.0-20-generic
+    Use 'apt autoremove' to remove them.
+    The following NEW packages will be installed:
+          libuv1 python3-netifaces
+    The following packages will be upgraded:
+      apport apt apt-utils base-files bind9-host bsdutils cloud-init cloud-initramfs-copymods cloud-initramfs-dyn-netconf command-not-found
+      command-not-found-data console-setup console-setup-linux cryptsetup cryptsetup-bin dnsutils dpkg ebtables fdisk friendly-recovery
+      gcc-8-base grub-common grub-pc grub-pc-bin grub2-common initramfs-tools initramfs-tools-bin initramfs-tools-core keyboard-configuration
+      kmod landscape-common language-selector-common libapt-inst2.0 libapt-pkg5.0 libbind9-160 libblkid1 libcryptsetup12 libdns-export1100
+      libdns1100 libfdisk1 libgcc1 libglib2.0-0 libglib2.0-data libirs160 libisc-export169 libisc169 libisccc160 libisccfg160 libkmod2
+      libldap-2.4-2 libldap-common liblwres160 liblxc-common liblxc1 libmount1 libncurses5 libncursesw5 libparted2 libplymouth4
+      libpython3-stdlib libpython3.6 libpython3.6-minimal libpython3.6-stdlib libsmartcols1 libstdc++6 libtinfo5 libuuid1 lshw lxcfs lxd
+      lxd-client man-db mdadm mount ncurses-base ncurses-bin ncurses-term netcat-openbsd netplan.io networkd-dispatcher nplan open-iscsi
+      open-vm-tools overlayroot parted plymouth plymouth-theme-ubuntu-text pollinate python-apt-common python3 python3-apport python3-apt
+      python3-commandnotfound python3-distupgrade python3-gdbm python3-minimal python3-problem-report python3-software-properties
+      python3-update-manager python3.6 python3.6-minimal screen snapd software-properties-common sosreport squashfs-tools ssh-import-id tmux
+      ubuntu-keyring ubuntu-release-upgrader-core unattended-upgrades update-manager-core update-notifier-common util-linux uuid-runtime
+      wireless-regdb
+    116 upgraded, 2 newly installed, 0 to remove and 0 not upgraded.
+    Need to get 49.2 MB of archives.
+    After this operation, 3,223 kB of additional disk space will be used.
+    Do you want to continue? [Y/n] Y
+
+When asked about where to install Grub, choose the sandisk /dev/sdg in this case:
+
+<img src="images/howto_zfs/grub_on_sandisk.jpg">
+
+When asked about what to do  with the 20auto-upgrades file choose "keep the local version currently installed"
+
+<img src="images/howto_zfs/auto_uppgrade.jpg">
+
+Ok upgrade all done!, let's remove unneccesary packages:
+
+    root@zeus:~# apt autoremove
+    Reading package lists... Done
+    Building dependency tree
+    Reading state information... Done
+    The following packages will be REMOVED:
+      linux-headers-4.15.0-20 linux-headers-4.15.0-20-generic linux-image-4.15.0-20-generic linux-modules-4.15.0-20-generic
+      linux-modules-extra-4.15.0-20-generic
+    0 upgraded, 0 newly installed, 5 to remove and 0 not upgraded.
+    After this operation, 335 MB disk space will be freed.
+    Do you want to continue? [Y/n] Y
+
+
 
 More to come here...
 
