@@ -187,7 +187,7 @@ When asked about what to do  with the 20auto-upgrades file choose "keep the loca
 
 <a href="images/howto_zfs/auto_uppgrade.jpg">
 <img src="images/howto_zfs/auto_uppgrade.jpg">
-<a href="images/howto_zfs/auto_uppgrade.jpg">
+</a>
 
 Ok upgrade all done!, let's remove unneccesary packages:
 
