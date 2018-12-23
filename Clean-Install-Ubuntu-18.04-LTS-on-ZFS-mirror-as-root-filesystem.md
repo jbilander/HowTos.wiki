@@ -179,11 +179,15 @@ Now do the upgrade:
 
 When asked about where to install Grub, choose the sandisk /dev/sdg in this case:
 
+<a href="images/howto_zfs/grub_on_sandisk.jpg">
 <img src="images/howto_zfs/grub_on_sandisk.jpg">
+</a>
 
 When asked about what to do  with the 20auto-upgrades file choose "keep the local version currently installed"
 
+<a href="images/howto_zfs/auto_uppgrade.jpg">
 <img src="images/howto_zfs/auto_uppgrade.jpg">
+<a href="images/howto_zfs/auto_uppgrade.jpg">
 
 Ok upgrade all done!, let's remove unneccesary packages:
 
@@ -199,6 +203,22 @@ Ok upgrade all done!, let's remove unneccesary packages:
     Do you want to continue? [Y/n] Y
 
 
+Ok, at last, Install ZFS support on this new system:
+
+    root@zeus:~# apt install zfs-initramfs
+    Reading package lists... Done
+    Building dependency tree
+    Reading state information... Done
+    The following additional packages will be installed:
+      libnvpair1linux libuutil1linux libzfs2linux libzpool2linux zfs-zed zfsutils-linux
+    Suggested packages:
+      nfs-kernel-server samba-common-bin
+    The following NEW packages will be installed:
+      libnvpair1linux libuutil1linux libzfs2linux libzpool2linux zfs-initramfs zfs-zed zfsutils-linux
+    0 upgraded, 7 newly installed, 0 to remove and 0 not upgraded.
+    Need to get 1,190 kB of archives.
+    After this operation, 4,367 kB of additional disk space will be used.
+    Do you want to continue? [Y/n] Y
 
 More to come here...
 
