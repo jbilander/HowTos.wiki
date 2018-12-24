@@ -304,6 +304,22 @@ Now, this will take a while to finish so just wait until done...for me the creat
 
 When done, let's boot up our system on the usb-stick once again.
 
+We can now take a peek (show first few lines) in the archive file with this command:
+
+    root@zeus:~# cd /
+    root@zeus:/# tar -tf backup.tar.gz | head
+    mnt/sandisk/
+    mnt/sandisk/mnt/
+    mnt/sandisk/usr/
+    mnt/sandisk/usr/games/
+    mnt/sandisk/usr/bin/
+    mnt/sandisk/usr/bin/usbhid-dump
+    mnt/sandisk/usr/bin/calendar
+    mnt/sandisk/usr/bin/pslog
+    mnt/sandisk/usr/bin/skill
+    mnt/sandisk/usr/bin/grotty
+
+We notice the _mnt/sandisk_ folder structure so we'll have to account for that when extracting this file to disk later on.
 
 ***
 
