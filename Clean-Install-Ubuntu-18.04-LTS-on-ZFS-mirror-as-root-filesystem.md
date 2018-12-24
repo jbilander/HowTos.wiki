@@ -136,7 +136,7 @@ Ok, lets turn unattended-upgr off,
 
     root@zeus:~# vi /etc/apt/apt.conf.d/20auto-upgrades
 
-Once you have the file opened, switch off the Update-Package-Lists directive from 1 to 0 as shown below:
+Once you have the file opened, switch off the Unattended-Upgrade directive from 1 to 0 as shown below:
 
     APT::Periodic::Update-Package-Lists "1";
     APT::Periodic::Unattended-Upgrade "0";
