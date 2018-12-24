@@ -220,6 +220,32 @@ Ok, at last, Install ZFS support on this new system:
     After this operation, 4,367 kB of additional disk space will be used.
     Do you want to continue? [Y/n] Y
 
+
+***
+
+Ok, we are now ready to take a backup of our system, but first let us remove the swap-file, it will only waste space on our backup archive file.
+
+    root@zeus:~# vi /etc/fstab
+
+Comment out the swap entry:
+
+    #/swap.img      none    swap    sw      0       0
+
+and reboot
+
+    root@zeus:~# reboot
+
+and delete the swap file:
+
+    root@zeus:~# cd /
+    root@zeus:/# rm swap.img
+
+
+***
+
+Ok, now boot on the Ubuntu 18.04 LTS DVD media with the usb stick still plugged in.
+
+
 More to come here...
 
 Under construction...please come back later!
