@@ -245,6 +245,69 @@ and delete the swap file:
 
 Ok, now boot on the Ubuntu 18.04 LTS DVD media with the usb stick still plugged in.
 
+When presented with the following view:
+
+<a href="images/howto_zfs/IMG_0964_25.jpg">
+<img src="images/howto_zfs/IMG_0964_25.jpg" width="252" height="189">
+</a>
+
+Press Ctrl-Alt-F2 to get a shell:
+
+<a href="images/howto_zfs/IMG_0965_25.jpg">
+<img src="images/howto_zfs/IMG_0965_25.jpg" width="252" height="189">
+</a>
+
+Now, become root:
+
+    ubuntu-server@ubuntu-server:~$ sudo -s
+    root@ubuntu-server:~# 
+
+Create the folder _sandisk_ and mount the usb-stick under _/mnt/sandisk_
+
+    root@ubuntu-server:~# cd /mnt
+    root@ubuntu-server:/mnt# mkdir sandisk
+
+Check what device name the root partition got:
+
+    root@ubuntu-server:/mnt# lsblk
+
+<a href="images/howto_zfs/IMG_0968_25.jpg">
+<img src="images/howto_zfs/IMG_0968_25.jpg" width="252" height="189">
+</a>
+
+We can see that the root partition is named _/dev/sdg2_ on our system, so let's mount it:
+
+    root@ubuntu-server:/mnt# mount -t ext4 /dev/sdg2 /mnt/sandisk
+
+<a href="images/howto_zfs/IMG_0970_25.jpg">
+<img src="images/howto_zfs/IMG_0970_25.jpg" width="252" height="189">
+</a>
+
+Nice, we now have the root filesystem mounted under _/mnt/sandisk_, let's take a backup with the tar command, we will exclude the file itself from the archive:
+
+    root@ubuntu-server:/mnt# cd sandisk
+    root@ubuntu-server:/mnt/sandisk# tar -cvpzf backup.tar.gz --exclude=/mnt/sandisk/backup.tar.gz --one-file-system /mnt/sandisk
+
+<a href="images/howto_zfs/IMG_0971_25.jpg">
+<img src="images/howto_zfs/IMG_0971_25.jpg" width="252" height="189">
+</a>
+
+Now, this will take a while to finish so just wait until done...for me the created archive file became around 950 MB.
+
+<a href="images/howto_zfs/IMG_0973_25.jpg">
+<img src="images/howto_zfs/IMG_0973_25.jpg" width="252" height="189">
+</a>
+
+<a href="images/howto_zfs/IMG_0974_25.jpg">
+<img src="images/howto_zfs/IMG_0974_25.jpg" width="252" height="189">
+</a>
+
+When done, let's boot up our system on the usb-stick once again.
+
+
+***
+
+Create partitions on the new disk using fdisk:
 
 More to come here...
 
