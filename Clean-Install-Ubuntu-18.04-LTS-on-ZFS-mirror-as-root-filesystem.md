@@ -325,6 +325,31 @@ We notice the _mnt/sandisk_ folder structure so we'll have to account for that w
 
 Create partitions on the new disk using fdisk:
 
+First we need to find out what device names our disks for the main mirror has:
+
+    root@zeus:/# ls -al /dev/disk/by-id
+    total 0
+    drwxr-xr-x 2 root root 360 Dec 26 11:26 .
+    drwxr-xr-x 6 root root 120 Dec 26 11:26 ..
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R -> ../../sdc
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B -> ../../sdb
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 ata-ST9500620NS_9XF2KNT5 -> ../../sde
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 ata-ST9500620NS_9XF2KNWK -> ../../sdf
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 scsi-35000c50059545707 -> ../../sda
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 scsi-35000c50059d8b177 -> ../../sdd
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 usb-SanDisk_Ultra_20052444501D7241AE8F-0:0 -> ../../sdg
+    lrwxrwxrwx 1 root root  10 Dec 26 11:26 usb-SanDisk_Ultra_20052444501D7241AE8F-0:0-part1 -> ../../sdg1
+    lrwxrwxrwx 1 root root  10 Dec 26 11:26 usb-SanDisk_Ultra_20052444501D7241AE8F-0:0-part2 -> ../../sdg2
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 usb-TSSTcorp_CDDVDW_SE-S084C_SATASLIM00003000000-0:0 -> ../../sr0
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5000c50059545707 -> ../../sda
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5000c50059d8b177 -> ../../sdd
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5000c500651acfcf -> ../../sdf
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5000c500651ad32d -> ../../sde
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5002538570000670 -> ../../sdc
+    lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5002538570004e63 -> ../../sdb
+
+Okay, so _/dev/sda_ and _/dev/sdd_ are the savvio disks we are going to use for the main mirror.
+
 More to come here...
 
 Under construction...please come back later!
