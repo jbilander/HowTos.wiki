@@ -374,6 +374,12 @@ Note if you have old partitions and want to zero out the disks you can use the d
 
 Create partitions on the first disk _/dev/sda_
 
+    root@zeus:/# fdisk /dev/sda
+
+    Welcome to fdisk (util-linux 2.31.1).
+    Changes will remain in memory only, until you decide to write them.
+    Be careful before using the write command.
+
     Command (m for help): n
     Partition number (1-128, default 1): <enter>
     First sector (34-1172123534, default 2048): <enter>
@@ -418,6 +424,12 @@ Create partitions on the first disk _/dev/sda_
 
 
 Create partitions on the second disk _/dev/sdd_
+
+    root@zeus:/# fdisk /dev/sdd
+
+    Welcome to fdisk (util-linux 2.31.1).
+    Changes will remain in memory only, until you decide to write them.
+    Be careful before using the write command.
 
     Command (m for help): n
     Partition number (1-128, default 1): <enter>
