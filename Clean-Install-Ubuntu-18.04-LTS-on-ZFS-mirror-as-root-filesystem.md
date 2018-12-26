@@ -380,6 +380,16 @@ Create partitions on the first disk _/dev/sda_
     Changes will remain in memory only, until you decide to write them.
     Be careful before using the write command.
 
+Please note! if you get something like this from fdisk:
+
+    Device does not contain a recognized partition table.
+    Created a new DOS disklabel with disk identifier 0xe63083a7.
+
+Just create a GPT instead:
+
+    Command (m for help): g
+    Created a new GPT disklabel (GUID: CF097B2B-D56F-F542-A9D1-2CFEF95602F3).
+
     Command (m for help): n
     Partition number (1-128, default 1): <enter>
     First sector (34-1172123534, default 2048): <enter>
