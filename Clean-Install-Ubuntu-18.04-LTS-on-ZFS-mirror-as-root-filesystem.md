@@ -323,9 +323,10 @@ We notice the _mnt/sandisk_ folder structure so we'll have to account for that w
 
 ***
 
-Create partitions on the new disk using fdisk:
+Create the ZFS Pool for the root mirror
+-----------------------------------------
 
-First we need to find out what device names our disks for the main mirror has:
+First, find out the disk by id:
 
     root@zeus:/# ls -al /dev/disk/by-id
     total 0
@@ -348,26 +349,34 @@ First we need to find out what device names our disks for the main mirror has:
     lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5002538570000670 -> ../../sdc
     lrwxrwxrwx 1 root root   9 Dec 26 11:26 wwn-0x5002538570004e63 -> ../../sdb
 
-Okay, so _/dev/sda_ and _/dev/sdd_ are the savvio disks we are going to use for the main mirror.
 
-    Creating the BIOS boot partition
-    --------------------------------
+Okay, **scsi-35000c50059545707** (_/dev/sda_) and **scsi-35000c50059d8b177** (_/dev/sdd_) are the two Savvio disks.
 
-    root@zeus:/# fdisk /dev/sda
+Checking status with fdisk:
 
-    Welcome to fdisk (util-linux 2.31.1).
-    Changes will remain in memory only, until you decide to write them.
-    Be careful before using the write command.
+    root@zeus:/dev/disk/by-id# fdisk -l /dev/sda
+    Disk /dev/sda: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
 
-    Device does not contain a recognized partition table.
-    Created a new DOS disklabel with disk identifier 0x02d841bd.
+    root@zeus:/dev/disk/by-id# fdisk -l /dev/sdd
+    Disk /dev/sdd: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
 
-    Command (m for help): g
-    Created a new GPT disklabel (GUID: C3BD2D3C-6EED-4546-B901-799E9285B04D).
+Note if you have old partitions and want to zero out the disks you can use the dd-command like this:
+
+    root@zeus:~# dd if=/dev/zero of=/dev/sda bs=4M status=progress
+    root@zeus:~# dd if=/dev/zero of=/dev/sdd bs=4M status=progress
+
+
+Create partitions on the first disk _/dev/sda_
 
     Command (m for help): n
-    Partition number (1-128, default 1):
-    First sector (2048-1172123534, default 2048):
+    Partition number (1-128, default 1): <enter>
+    First sector (34-1172123534, default 2048): <enter>
     Last sector, +sectors or +size{K,M,G,T,P} (2048-1172123534, default 1172123534): +2M
 
     Created a new partition 1 of type 'Linux filesystem' and of size 2 MiB.
@@ -377,45 +386,115 @@ Okay, so _/dev/sda_ and _/dev/sdd_ are the savvio disks we are going to use for 
     Partition type (type L to list all types): 4
     Changed type of partition 'Linux filesystem' to 'BIOS boot'.
 
-    Creating the ZFS partition
-    --------------------------------
-
     Command (m for help): n
-    Partition number (2-128, default 2):
-    First sector (6144-1172123534, default 6144):
-    Last sector, +sectors or +size{K,M,G,T,P} (6144-1172123534, default 1172123534):
+    Partition number (2-128, default 2): <enter>
+    First sector (6144-1172123534, default 6144): <enter>
+    Last sector, +sectors or +size{K,M,G,T,P} (6144-1172123534, default 1172123534): <enter>
 
     Created a new partition 2 of type 'Linux filesystem' and of size 558.9 GiB.
 
     Command (m for help): t
-    Partition number (1,2, default 2):
+    Partition number (1,2, default 2): <enter>
     Partition type (type L to list all types): 48
 
     Changed type of partition 'Linux filesystem' to 'Solaris /usr & Apple ZFS'.
 
-    Now write the partitions to disk
-    --------------------------------
+    Command (m for help): p
+    Disk /dev/sda: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: CF097B2B-D56F-F542-A9D1-2CFEF95602F3
+
+    Device     Start        End    Sectors   Size Type
+    /dev/sda1   2048       6143       4096     2M BIOS boot
+    /dev/sda2   6144 1172123534 1172117391 558.9G Solaris /usr & Apple ZFS
 
     Command (m for help): w
     The partition table has been altered.
     Calling ioctl() to re-read partition table.
     Syncing disks.
 
-Now, verify it looks okay:
 
-    root@zeus:/# fdisk -l /dev/sda
-    Disk /dev/sda: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
+Create partitions on the second disk _/dev/sdd_
+
+    Command (m for help): n
+    Partition number (1-128, default 1): <enter>
+    First sector (34-1172123534, default 2048): <enter>
+    Last sector, +sectors or +size{K,M,G,T,P} (2048-1172123534, default 1172123534): +2M
+
+    Created a new partition 1 of type 'Linux filesystem' and of size 2 MiB.
+
+    Command (m for help): t
+    Selected partition 1
+    Partition type (type L to list all types): 4
+    Changed type of partition 'Linux filesystem' to 'BIOS boot'.
+
+    Command (m for help): n
+    Partition number (2-128, default 2): <enter>
+    First sector (6144-1172123534, default 6144): <enter>
+    Last sector, +sectors or +size{K,M,G,T,P} (6144-1172123534, default 1172123534): <enter>
+
+    Created a new partition 2 of type 'Linux filesystem' and of size 558.9 GiB.
+
+    Command (m for help): t
+    Partition number (1,2, default 2): <enter>
+    Partition type (type L to list all types): 48
+
+    Changed type of partition 'Linux filesystem' to 'Solaris /usr & Apple ZFS'.
+
+    Command (m for help): p
+    Disk /dev/sdd: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
     Units: sectors of 1 * 512 = 512 bytes
     Sector size (logical/physical): 512 bytes / 512 bytes
     I/O size (minimum/optimal): 512 bytes / 512 bytes
     Disklabel type: gpt
-    Disk identifier: C3BD2D3C-6EED-4546-B901-799E9285B04D
+    Disk identifier: 84326FC4-B36B-FB40-AB83-684C2089EED0
 
     Device     Start        End    Sectors   Size Type
-    /dev/sda1   2048       6143       4096     2M BIOS boot
-    /dev/sda2   6144 1172123534 1172117391 558.9G Solaris /usr & Apple ZFS
+    /dev/sdd1   2048       6143       4096     2M BIOS boot
+    /dev/sdd2   6144 1172123534 1172117391 558.9G Solaris /usr & Apple ZFS
 
-Nice!
+    Command (m for help): w
+    The partition table has been altered.
+    Calling ioctl() to re-read partition table.
+    Syncing disks.
+
+Check the partition id's:
+
+    root@zeus:/# ls -al /dev/disk/by-id/scsi*
+    lrwxrwxrwx 1 root root  9 Dec 26 17:39 /dev/disk/by-id/scsi-35000c50059545707 -> ../../sda
+    lrwxrwxrwx 1 root root 10 Dec 26 17:39 /dev/disk/by-id/scsi-35000c50059545707-part1 -> ../../sda1
+    lrwxrwxrwx 1 root root 10 Dec 26 17:39 /dev/disk/by-id/scsi-35000c50059545707-part2 -> ../../sda2
+    lrwxrwxrwx 1 root root  9 Dec 26 17:42 /dev/disk/by-id/scsi-35000c50059d8b177 -> ../../sdd
+    lrwxrwxrwx 1 root root 10 Dec 26 17:42 /dev/disk/by-id/scsi-35000c50059d8b177-part1 -> ../../sdd1
+    lrwxrwxrwx 1 root root 10 Dec 26 17:42 /dev/disk/by-id/scsi-35000c50059d8b177-part2 -> ../../sdd2
+
+
+You can't boot from ZFS directly because your firmware doesn't know what ZFS is. So there needs to be a non-ZFS partition the firmware can boot from (sda1/sdd1), and since this won't be protected by ZFS redundancy, it makes sense to have copies of it in many places.
+
+Let's create the mirror:
+
+    root@zeus:/# zpool create -o ashift=12 rpool mirror /dev/disk/by-id/scsi-35000c50059545707-part2 /dev/disk/by-id/scsi-35000c50059d8b177-part2
+
+And check status:
+
+    root@zeus:/# zpool status
+      pool: rpool
+     state: ONLINE
+      scan: none requested
+    config:
+    
+            NAME                              STATE     READ WRITE CKSUM
+            rpool                             ONLINE       0     0     0
+              mirror-0                        ONLINE       0     0     0
+                scsi-35000c50059545707-part2  ONLINE       0     0     0
+                scsi-35000c50059d8b177-part2  ONLINE       0     0     0
+
+    errors: No known data errors
+
+
 
 
 
