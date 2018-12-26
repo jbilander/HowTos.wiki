@@ -506,7 +506,68 @@ And check status:
 
     errors: No known data errors
 
+Nice!
 
+Now, Create a zfs os folder under our rpool:
+
+    root@zeus:/# zfs create rpool/os
+
+Create a folder for our Ubuntu 18.04 LTS installation:
+
+    root@zeus:/# zfs create rpool/os/ubuntu-1804-lts
+
+Check that everything looks alright:
+
+    root@zeus:/# df -h
+    Filesystem                Size  Used Avail Use% Mounted on
+    udev                       16G     0   16G   0% /dev
+    tmpfs                     3.2G  1.7M  3.2G   1% /run
+    /dev/sdg2                  30G  3.3G   25G  12% /
+    tmpfs                      16G     0   16G   0% /dev/shm
+    tmpfs                     5.0M     0  5.0M   0% /run/lock
+    tmpfs                      16G     0   16G   0% /sys/fs/cgroup
+    /dev/loop0                 90M   90M     0 100% /snap/core/6130
+    /dev/loop1                 87M   87M     0 100% /snap/core/4486
+    tmpfs                     3.2G     0  3.2G   0% /run/user/1000
+    rpool                     539G  128K  539G   1% /rpool
+    rpool/os                  539G  128K  539G   1% /rpool/os
+    rpool/os/ubuntu-1804-lts  539G  128K  539G   1% /rpool/os/ubuntu-1804-lts
+
+Nice, extract the tarball to the rpool/os/ubuntu-1804-lts folder, remember to strip the /mnt/sandisk structure like this:
+
+    root@zeus:/# tar xfz backup.tar.gz --strip-components=2 -C rpool/os/ubuntu-1804-lts
+
+and verify it looks alright:
+
+    root@zeus:/# ls -al /rpool/os/ubuntu-1804-lts/
+    total 94
+    drwxr-xr-x 23 root root  27 Dec 26 19:01 .
+    drwxr-xr-x  3 root root   3 Dec 26 18:50 ..
+    drwxr-xr-x  2 root root 172 Dec 23 13:57 bin
+    drwxr-xr-x  3 root root  13 Dec 23 14:36 boot
+    drwxr-xr-x  4 root root  15 Apr 26  2018 dev
+    drwxr-xr-x 92 root root 178 Dec 24 13:24 etc
+    drwxr-xr-x  3 root root   3 Dec 16 17:16 home
+    lrwxrwxrwx  1 root root  33 Dec 23 13:37 initrd.img -> boot/initrd.img-4.15.0-43-generic
+    lrwxrwxrwx  1 root root  33 Dec 23 13:37 initrd.img.old -> boot/initrd.img-4.15.0-42-generic
+    drwxr-xr-x 22 root root  35 Dec 23 14:33 lib
+    drwxr-xr-x  2 root root   3 Apr 26  2018 lib64
+    drwx------  2 root root   2 Dec 16 16:51 lost+found
+    drwxr-xr-x  2 root root   2 Apr 26  2018 media
+    drwxr-xr-x  2 root root   2 Apr 26  2018 mnt
+    drwxr-xr-x  2 root root   2 Apr 26  2018 opt
+    drwxr-xr-x  2 root root   2 Apr 24  2018 proc
+    drwx------  3 root root   5 Dec 16 17:16 root
+    drwxr-xr-x  9 root root  12 Apr 26  2018 run
+    drwxr-xr-x  2 root root 234 Dec 23 14:33 sbin
+    drwxr-xr-x  4 root root   5 Dec 16 17:17 snap
+    drwxr-xr-x  2 root root   2 Apr 26  2018 srv
+    drwxr-xr-x  2 root root   2 Apr 24  2018 sys
+    drwxrwxrwt  7 root root   7 Dec 24 13:38 tmp
+    drwxr-xr-x 10 root root  10 Apr 26  2018 usr
+    drwxr-xr-x 13 root root  15 Apr 26  2018 var
+    lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz -> boot/vmlinuz-4.15.0-43-generic
+    lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz.old -> boot/vmlinuz-4.15.0-42-generic
 
 
 
