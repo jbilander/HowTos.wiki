@@ -486,6 +486,8 @@ Check the partition id's:
 
 You can't boot from ZFS directly because your firmware doesn't know what ZFS is. So there needs to be a non-ZFS partition the firmware can boot from (sda1/sdd1), and since this won't be protected by ZFS redundancy, it makes sense to have copies of it in many places.
 
+The BIOS Boot Partition is used by GRUB 2 when booting from a GUID Partition Table (GPT) disk on a BIOS-based computer. Complex boot loaders such as GRUB 2 cannot fit entirely within the confines of the MBR's 398 to 446 bytes of space, thus they need an ancillary storage space. On MBR disks, such boot loaders typically use the sectors immediately following the MBR for this storage; that space is usually known as the "MBR gap". No equivalent unused space exists on GPT disks, and the BIOS boot partition is a way to officially allocate such space for use by the boot loader.
+
 Let's create the mirror:
 
     root@zeus:/# zpool create -o ashift=12 rpool mirror /dev/disk/by-id/scsi-35000c50059545707-part2 /dev/disk/by-id/scsi-35000c50059d8b177-part2
@@ -569,6 +571,127 @@ and verify it looks alright:
     lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz -> boot/vmlinuz-4.15.0-43-generic
     lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz.old -> boot/vmlinuz-4.15.0-42-generic
 
+
+Make system bootable
+-----------------------
+
+    root@zeus:/# cd /rpool/os/ubuntu-1804-lts/
+    root@zeus:/rpool/os/ubuntu-1804-lts# mount --bind /dev dev
+    root@zeus:/rpool/os/ubuntu-1804-lts# mount --bind /proc proc
+    root@zeus:/rpool/os/ubuntu-1804-lts# mount --bind /sys sys
+    root@zeus:/rpool/os/ubuntu-1804-lts# mount --bind /run run
+    root@zeus:/rpool/os/ubuntu-1804-lts# chroot .
+
+You are now in the new system :) so lets update grub...
+
+    root@zeus:/# update-grub
+    Generating grub configuration file ...
+    Found linux image: /boot/vmlinuz-4.15.0-43-generic
+    Found initrd image: /boot/initrd.img-4.15.0-43-generic
+    Found linux image: /boot/vmlinuz-4.15.0-42-generic
+    Found initrd image: /boot/initrd.img-4.15.0-42-generic
+    done
+
+Install grub on the /dev/sda and /dev/sdd disks using id:
+
+    root@zeus:/# grub-install /dev/disk/by-id/scsi-35000c50059545707
+    Installing for i386-pc platform.
+    Installation finished. No error reported.
+
+    root@zeus:/# grub-install /dev/disk/by-id/scsi-35000c50059d8b177
+    Installing for i386-pc platform.
+    Installation finished. No error reported.
+
+now exit from the chroot:
+
+    root@zeus:/# exit
+    exit
+    root@zeus:/rpool/os/ubuntu-1804-lts# umount dev
+    root@zeus:/rpool/os/ubuntu-1804-lts# umount proc
+    root@zeus:/rpool/os/ubuntu-1804-lts# umount sys
+    root@zeus:/rpool/os/ubuntu-1804-lts# umount run
+
+Edit fstab in rpool/os/ubuntu-1804-lts/etc/fstab, comment out the mapping of root entry
+
+    root@zeus:/rpool/os/ubuntu-1804-lts# vi etc/fstab
+    #UUID=e08eab7e-0152-11e9-be44-ac1f6b90eb0a / ext4 defaults 0 0
+
+Check out the zfs mountpoints:
+
+    root@zeus:/rpool/os/ubuntu-1804-lts# cd /
+
+    root@zeus:/# zfs get all|grep mountpoint
+    rpool                     mountpoint            /rpool                     default
+    rpool/os                  mountpoint            /rpool/os                  default
+    rpool/os/ubuntu-1804-lts  mountpoint            /rpool/os/ubuntu-1804-lts  default
+
+Change mountpoint to /
+
+    root@zeus:/# zfs set mountpoint=/ rpool/os/ubuntu-1804-lts
+    cannot mount '/': directory is not empty
+    property may be set but unable to remount filesystem
+
+and verify:
+
+    root@zeus:/# zfs get all|grep mountpoint
+    rpool                     mountpoint            /rpool                 default
+    rpool/os                  mountpoint            /rpool/os              default
+    rpool/os/ubuntu-1804-lts  mountpoint            /                      local
+
+Now export all:
+
+    root@zeus:/# zpool export -a
+
+And shutdown the server:
+
+    root@zeus:/# shutdown -h now
+
+Remove the usb-stick and boot from any of the Savvio disks, meaning do nothing, and it will boot from the first disk :)
+
+Nice, the system boots fine, don't worry if you see some garbled text during the boot like below. Grub cannot reliably perform a directory listing of a zpool due to a bug, Grub can, however, read the files required to boot, so just wait...
+
+
+<a href="images/howto_zfs/IMG_0977_25.jpg">
+<img src="images/howto_zfs/IMG_0977_25.jpg" width="252" height="189">
+</a>
+<a href="images/howto_zfs/IMG_0980_25.jpg">
+<img src="images/howto_zfs/IMG_0980_25.jpg" width="252" height="189">
+</a>
+
+Check the filesystems:
+
+    root@zeus:~# df -h
+    Filesystem                Size  Used Avail Use% Mounted on
+    udev                       16G     0   16G   0% /dev
+    tmpfs                     3.2G  1.6M  3.2G   1% /run
+    rpool/os/ubuntu-1804-lts  539G  2.5G  537G   1% /
+    tmpfs                      16G     0   16G   0% /dev/shm
+    tmpfs                     5.0M     0  5.0M   0% /run/lock
+    tmpfs                      16G     0   16G   0% /sys/fs/cgroup
+    /dev/loop0                 87M   87M     0 100% /snap/core/4486
+    /dev/loop1                 90M   90M     0 100% /snap/core/6130
+    rpool                     537G  128K  537G   1% /rpool
+    rpool/os                  537G  128K  537G   1% /rpool/os
+    tmpfs                     3.2G     0  3.2G   0% /run/user/1000
+
+Check the zpool status:
+
+    root@zeus:/# zpool status
+      pool: rpool
+     state: ONLINE
+      scan: none requested
+    config:
+
+            NAME                              STATE     READ WRITE CKSUM
+            rpool                             ONLINE       0     0     0
+              mirror-0                        ONLINE       0     0     0
+                scsi-35000c50059545707-part2  ONLINE       0     0     0
+                scsi-35000c50059d8b177-part2  ONLINE       0     0     0
+
+    errors: No known data errors
+
+
+***
 
 
 More to come here...
