@@ -350,6 +350,75 @@ First we need to find out what device names our disks for the main mirror has:
 
 Okay, so _/dev/sda_ and _/dev/sdd_ are the savvio disks we are going to use for the main mirror.
 
+    Creating the BIOS boot partition
+    --------------------------------
+
+    root@zeus:/# fdisk /dev/sda
+
+    Welcome to fdisk (util-linux 2.31.1).
+    Changes will remain in memory only, until you decide to write them.
+    Be careful before using the write command.
+
+    Device does not contain a recognized partition table.
+    Created a new DOS disklabel with disk identifier 0x02d841bd.
+
+    Command (m for help): g
+    Created a new GPT disklabel (GUID: C3BD2D3C-6EED-4546-B901-799E9285B04D).
+
+    Command (m for help): n
+    Partition number (1-128, default 1):
+    First sector (2048-1172123534, default 2048):
+    Last sector, +sectors or +size{K,M,G,T,P} (2048-1172123534, default 1172123534): +2M
+
+    Created a new partition 1 of type 'Linux filesystem' and of size 2 MiB.
+
+    Command (m for help): t
+    Selected partition 1
+    Partition type (type L to list all types): 4
+    Changed type of partition 'Linux filesystem' to 'BIOS boot'.
+
+    Creating the ZFS partition
+    --------------------------------
+
+    Command (m for help): n
+    Partition number (2-128, default 2):
+    First sector (6144-1172123534, default 6144):
+    Last sector, +sectors or +size{K,M,G,T,P} (6144-1172123534, default 1172123534):
+
+    Created a new partition 2 of type 'Linux filesystem' and of size 558.9 GiB.
+
+    Command (m for help): t
+    Partition number (1,2, default 2):
+    Partition type (type L to list all types): 48
+
+    Changed type of partition 'Linux filesystem' to 'Solaris /usr & Apple ZFS'.
+
+    Now write the partitions to disk
+    --------------------------------
+
+    Command (m for help): w
+    The partition table has been altered.
+    Calling ioctl() to re-read partition table.
+    Syncing disks.
+
+Now, verify it looks okay:
+
+    root@zeus:/# fdisk -l /dev/sda
+    Disk /dev/sda: 558.9 GiB, 600127266816 bytes, 1172123568 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: C3BD2D3C-6EED-4546-B901-799E9285B04D
+
+    Device     Start        End    Sectors   Size Type
+    /dev/sda1   2048       6143       4096     2M BIOS boot
+    /dev/sda2   6144 1172123534 1172117391 558.9G Solaris /usr & Apple ZFS
+
+Nice!
+
+
+
 More to come here...
 
 Under construction...please come back later!
