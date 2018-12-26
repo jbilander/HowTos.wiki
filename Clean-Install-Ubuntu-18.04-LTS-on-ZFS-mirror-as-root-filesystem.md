@@ -484,7 +484,7 @@ Check the partition id's:
     lrwxrwxrwx 1 root root 10 Dec 26 17:42 /dev/disk/by-id/scsi-35000c50059d8b177-part2 -> ../../sdd2
 
 
-You can't boot from ZFS directly because your firmware doesn't know what ZFS is. So there needs to be a non-ZFS partition the firmware can boot from (sda1/sdd1), and since this won't be protected by ZFS redundancy, it makes sense to have copies of it in many places.
+You can't boot from ZFS directly because your firmware doesn't know what ZFS is. So there needs to be a non-ZFS partition the firmware can boot from MBR + Boot partition (sda1/sdd1), and since this won't be protected by ZFS redundancy, it makes sense to have copies of it in many places, at least two, to provide redundancy in the event of hardware failure.
 
 The BIOS Boot Partition is used by GRUB 2 when booting from a GUID Partition Table (GPT) disk on a BIOS-based computer. Complex boot loaders such as GRUB 2 cannot fit entirely within the confines of the MBR's 398 to 446 bytes of space, thus they need an ancillary storage space. On MBR disks, such boot loaders typically use the sectors immediately following the MBR for this storage; that space is usually known as the "MBR gap". No equivalent unused space exists on GPT disks, and the BIOS boot partition is a way to officially allocate such space for use by the boot loader.
 
@@ -693,6 +693,24 @@ Check the zpool status:
 
 ***
 
+Some improvements/tweaks that can be made to increase ZFS performance
+
+The atime property controls file access time tracking. This hurts performance and most applications don't need it. But it's on by default.
+
+    zfs set atime=off pool
+
+this is said to make ZFS significantly faster:
+
+    zfs set xattr=sa pool
+
+And compression can be added:
+
+    zfs set compression=on pool
+
+
+***
+
+Next we will look into set up ZIL on the SSD drives
 
 More to come here...
 
