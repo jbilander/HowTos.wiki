@@ -390,6 +390,8 @@ Just create a GPT instead:
     Command (m for help): g
     Created a new GPT disklabel (GUID: CF097B2B-D56F-F542-A9D1-2CFEF95602F3).
 
+And start creating the new partitions:
+
     Command (m for help): n
     Partition number (1-128, default 1): <enter>
     First sector (34-1172123534, default 2048): <enter>
