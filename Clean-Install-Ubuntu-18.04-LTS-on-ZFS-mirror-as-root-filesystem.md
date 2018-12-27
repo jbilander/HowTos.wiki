@@ -722,7 +722,69 @@ And compression can be added:
 
 ***
 
-Next we will look into set up ZIL on the SSD drives
+Setting up a ZIL mirror
+--------------
+By default, the ZIL is allocated from blocks within the main pool. However, better performance might be possible by using separate intent log devices, such as NVRAM or dedicated SSD drives.
+
+Checking Id's for our Samsung SSD drives:
+
+    root@zeus:~# ls -al /dev/disk/by-id/ata-Sam*
+    lrwxrwxrwx 1 root root 9 Dec 27 14:24 /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R -> ../../sdc
+    lrwxrwxrwx 1 root root 9 Dec 27 14:24 /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B -> ../../sdb
+
+You can set up a ZFS log device when the storage pool is created or after the pool is created. Since we already have created the main pool (rpool) we will add it afterwards like this:
+
+    root@zeus:~# zpool add rpool log mirror /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B
+
+    root@zeus:~# zpool status
+      pool: rpool
+     state: ONLINE
+      scan: none requested
+    config:
+
+            NAME                                                 STATE     READ WRITE CKSUM
+            rpool                                                ONLINE       0     0     0
+              mirror-0                                           ONLINE       0     0     0
+                scsi-35000c50059545707-part2                     ONLINE       0     0     0
+                scsi-35000c50059d8b177-part2                     ONLINE       0     0     0
+            logs
+              mirror-1                                           ONLINE       0     0     0
+                ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R  ONLINE       0     0     0
+                ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B  ONLINE       0     0     0
+
+    errors: No known data errors
+
+Nice!
+
+Checking how the drives were partitioned:
+
+    root@zeus:~# fdisk -l /dev/sdb
+    Disk /dev/sdb: 372.6 GiB, 400088457216 bytes, 781422768 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: BD421E0A-4251-DF4C-8346-743AB1221C91
+
+    Device         Start       End   Sectors   Size Type
+    /dev/sdb1       2048 781406207 781404160 372.6G Solaris /usr & Apple ZFS
+    /dev/sdb9  781406208 781422591     16384     8M Solaris reserved 1
+
+    root@zeus:~# fdisk -l /dev/sdc
+    Disk /dev/sdc: 372.6 GiB, 400088457216 bytes, 781422768 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: E79703FE-12F0-994D-87AF-22B810EB2780
+
+    Device         Start       End   Sectors   Size Type
+    /dev/sdc1       2048 781406207 781404160 372.6G Solaris /usr & Apple ZFS
+    /dev/sdc9  781406208 781422591     16384     8M Solaris reserved 1
+
+
+***
+
 
 More to come here...
 
