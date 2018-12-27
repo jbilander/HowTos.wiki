@@ -736,6 +736,8 @@ You can set up a ZFS log device when the storage pool is created or after the po
 
     root@zeus:~# zpool add rpool log mirror /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R /dev/disk/by-id/ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B
 
+Thats it! Now check the pool status:
+
     root@zeus:~# zpool status
       pool: rpool
      state: ONLINE
