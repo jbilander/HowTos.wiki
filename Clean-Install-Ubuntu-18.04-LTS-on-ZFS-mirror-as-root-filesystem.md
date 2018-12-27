@@ -787,7 +787,198 @@ Checking how the drives were partitioned:
 
 ***
 
+Adding a backup pool mirror
+---------------------------
 
-More to come here...
+Checking id's of the disks for the backup mirror:
 
-Under construction...please come back later!
+    root@zeus:~# ls -al /dev/disk/by-id/ata-ST*
+    lrwxrwxrwx 1 root root 9 Dec 27 14:24 /dev/disk/by-id/ata-ST9500620NS_9XF2KNT5 -> ../../sde
+    lrwxrwxrwx 1 root root 9 Dec 27 14:24 /dev/disk/by-id/ata-ST9500620NS_9XF2KNWK -> ../../sdf
+
+create the backup pool mirror, lets call it "backup"
+
+    root@zeus:/# zpool create -o ashift=12 backup mirror /dev/disk/by-id/ata-ST9500620NS_9XF2KNT5 /dev/disk/by-id/ata-ST9500620NS_9XF2KNWK
+
+Done!, check status:
+
+    root@zeus:~# zpool status
+      pool: backup
+     state: ONLINE
+      scan: none requested
+    config:
+
+            NAME                          STATE     READ WRITE CKSUM
+            backup                        ONLINE       0     0     0
+              mirror-0                    ONLINE       0     0     0
+                ata-ST9500620NS_9XF2KNT5  ONLINE       0     0     0
+                ata-ST9500620NS_9XF2KNWK  ONLINE       0     0     0
+
+    errors: No known data errors
+
+      pool: rpool
+     state: ONLINE
+      scan: none requested
+    config:
+
+            NAME                                                 STATE     READ WRITE CKSUM
+            rpool                                                ONLINE       0     0     0
+              mirror-0                                           ONLINE       0     0     0
+                scsi-35000c50059545707-part2                     ONLINE       0     0     0
+                scsi-35000c50059d8b177-part2                     ONLINE       0     0     0
+            logs
+              mirror-1                                           ONLINE       0     0     0
+                ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAF800045R  ONLINE       0     0     0
+                ata-Samsung_SSD_845DC_PRO_400GB_S1S2NWAG500511B  ONLINE       0     0     0
+
+    errors: No known data errors
+
+Check how the disks were partitioned:
+
+    root@zeus:~# fdisk -l /dev/sde
+    Disk /dev/sde: 465.8 GiB, 500107862016 bytes, 976773168 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: BF54FB2C-2BC9-844D-9153-360ACDC75F46
+
+    Device         Start       End   Sectors   Size Type
+    /dev/sde1       2048 976756735 976754688 465.8G Solaris /usr & Apple ZFS
+    /dev/sde9  976756736 976773119     16384     8M Solaris reserved 1
+    root@zeus:~# fdisk -l /dev/sdf
+    Disk /dev/sdf: 465.8 GiB, 500107862016 bytes, 976773168 sectors
+    Units: sectors of 1 * 512 = 512 bytes
+    Sector size (logical/physical): 512 bytes / 512 bytes
+    I/O size (minimum/optimal): 512 bytes / 512 bytes
+    Disklabel type: gpt
+    Disk identifier: CB0489EF-D28D-8645-BAD8-D4AC8D587687
+
+    Device         Start       End   Sectors   Size Type
+    /dev/sdf1       2048 976756735 976754688 465.8G Solaris /usr & Apple ZFS
+    /dev/sdf9  976756736 976773119     16384     8M Solaris reserved 1
+
+Check that our backup pool is mounted under /backup
+
+    root@zeus:/# zfs list
+    NAME                       USED  AVAIL  REFER  MOUNTPOINT
+    backup                     528K   449G    96K  /backup
+    rpool                     2.46G   536G    96K  /rpool
+    rpool/os                  2.46G   536G    96K  /rpool/os
+    rpool/os/ubuntu-1804-lts  2.46G   536G  2.43G  /
+
+And that it contains nothing at the moment:
+
+    root@zeus:/# cd /backup
+    root@zeus:/backup# ls -al
+    total 9
+    drwxr-xr-x  2 root root  2 Dec 27 16:55 .
+    drwxr-xr-x 25 root root 29 Dec 27 16:44 ..
+
+Nice!, now let's take a snapshot of our pool with the Ubuntu installation and send it to the backup:
+
+ZFS take snapshot, we call it snap1:
+
+    root@zeus:~# zfs snapshot rpool/os/ubuntu-1804-lts@snap1
+
+List snapshots:
+
+    root@zeus:~# zfs list -t snapshot
+    NAME                             USED  AVAIL  REFER  MOUNTPOINT
+    rpool/os/ubuntu-1804-lts@snap1  2.89M      -  2.42G  -
+
+Transfer it over...
+
+    root@zeus:/# zfs send -R rpool/os/ubuntu-1804-lts@snap1 | zfs receive -vF backup
+    receiving full stream of rpool/os/ubuntu-1804-lts@snap1 into backup@snap1
+    received 2.33G stream in 38 seconds (62.9M/sec)
+
+Check the content in /backup:
+
+    root@zeus:/# cd /backup
+    root@zeus:/backup# ls -al
+    total 127
+    drwxr-xr-x 25 root root  29 Dec 27 16:16 .
+    drwxr-xr-x 25 root root  29 Dec 27 16:44 ..
+    drwxr-xr-x  2 root root   2 Dec 27 16:16 backup
+    drwxr-xr-x  2 root root 172 Dec 23 13:57 bin
+    drwxr-xr-x  3 root root  13 Dec 23 14:36 boot
+    drwxr-xr-x  4 root root  15 Apr 26  2018 dev
+    drwxr-xr-x 92 root root 178 Dec 26 21:43 etc
+    drwxr-xr-x  3 root root   3 Dec 16 17:16 home
+    lrwxrwxrwx  1 root root  33 Dec 23 13:37 initrd.img -> boot/initrd.img-4.15.0-43-generic
+    lrwxrwxrwx  1 root root  33 Dec 23 13:37 initrd.img.old -> boot/initrd.img-4.15.0-42-generic
+    drwxr-xr-x 22 root root  35 Dec 23 14:33 lib
+    drwxr-xr-x  2 root root   3 Apr 26  2018 lib64
+    drwx------  2 root root   2 Dec 16 16:51 lost+found
+    drwxr-xr-x  2 root root   2 Apr 26  2018 media
+    drwxr-xr-x  2 root root   2 Apr 26  2018 mnt
+    drwxr-xr-x  2 root root   2 Apr 26  2018 opt
+    drwxr-xr-x  2 root root   2 Apr 24  2018 proc
+    drwx------  3 root root   5 Dec 16 17:16 root
+    drwxr-xr-x  2 root root   2 Dec 26 20:16 rpool
+    drwxr-xr-x  9 root root  12 Apr 26  2018 run
+    drwxr-xr-x  2 root root 234 Dec 23 14:33 sbin
+    drwxr-xr-x  4 root root   5 Dec 16 17:17 snap
+    drwxr-xr-x  2 root root   2 Apr 26  2018 srv
+    drwxr-xr-x  2 root root   2 Apr 24  2018 sys
+    drwxrwxrwt  9 root root   9 Dec 27 14:54 tmp
+    drwxr-xr-x 10 root root  10 Apr 26  2018 usr
+    drwxr-xr-x 13 root root  15 Apr 26  2018 var
+    lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz -> boot/vmlinuz-4.15.0-43-generic
+    lrwxrwxrwx  1 root root  30 Dec 23 13:37 vmlinuz.old -> boot/vmlinuz-4.15.0-42-generic
+
+Nice! Looks like a backup of our system :) Now verify the used space matches:
+
+Checking the filesystems we can see that we got a nice backup 2.5GB used (same as _rpool/os/ubuntu-1804-lts_) in the backup pool.
+
+    root@zeus:/backup# df -h
+    Filesystem                Size  Used Avail Use% Mounted on
+    udev                       16G     0   16G   0% /dev
+    tmpfs                     3.2G  1.7M  3.2G   1% /run
+    rpool/os/ubuntu-1804-lts  539G  2.5G  537G   1% /
+    tmpfs                      16G     0   16G   0% /dev/shm
+    tmpfs                     5.0M     0  5.0M   0% /run/lock
+    tmpfs                      16G     0   16G   0% /sys/fs/cgroup
+    /dev/loop1                 90M   90M     0 100% /snap/core/6130
+    /dev/loop0                 87M   87M     0 100% /snap/core/4486
+    rpool                     537G  128K  537G   1% /rpool
+    rpool/os                  537G  128K  537G   1% /rpool/os
+    tmpfs                     3.2G     0  3.2G   0% /run/user/1000
+    backup                    450G  2.5G  448G   1% /backup
+
+Looking at the snapshots we can see a _backup@snap1_ was created, we can delete all snapshots now if we like:
+
+    root@zeus:/backup# zfs list -t snapshot
+    NAME                             USED  AVAIL  REFER  MOUNTPOINT
+    backup@snap1                     336K      -  2.42G  -
+    rpool/os/ubuntu-1804-lts@snap1  22.1M      -  2.42G  -
+
+    root@zeus:/backup# zfs destroy backup@snap1
+    root@zeus:/backup# zfs destroy rpool/os/ubuntu-1804-lts@snap1
+
+    root@zeus:/backup# zfs list -t snapshot
+    no datasets available
+
+***
+
+Taking snapshots is a good way to handle system upgrades and/or release management:
+
+    1. During a maintenance window, shutdown services like apache, mysql etc..
+
+    2. Take a snapshot before altering anything on the system
+
+    3. Do system upgrade with "apt upgrade" and/or do other software upgrades
+
+    4. If anything went severely wrong do a rollback
+
+    root@zeus:/# zfs rollback rpool/os/ubuntu-1804-lts@snap1
+
+    5. If all went well, destroy the snapshot, we don't need it any more, it will only take up resources since the delta is stored.
+
+    root@zeus:/# zfs destroy rpool/os/ubuntu-1804-lts@snap1
+
+Okay, That's it, Enjoy your system running on ZFS :)
+
+Now it's time for configuring your system, let's start with setting the timezone :)
+
