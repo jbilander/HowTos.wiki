@@ -846,6 +846,8 @@ Check how the disks were partitioned:
     Device         Start       End   Sectors   Size Type
     /dev/sde1       2048 976756735 976754688 465.8G Solaris /usr & Apple ZFS
     /dev/sde9  976756736 976773119     16384     8M Solaris reserved 1
+
+
     root@zeus:~# fdisk -l /dev/sdf
     Disk /dev/sdf: 465.8 GiB, 500107862016 bytes, 976773168 sectors
     Units: sectors of 1 * 512 = 512 bytes
