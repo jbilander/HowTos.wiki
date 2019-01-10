@@ -17,5 +17,12 @@ This setup will make use of two public static IPs
 * One public IP for the router's GbE WAN Port 
 * One public IP for one of the internal GbE Ports of the Supermicro server.
 
-<img src="images/howto_router/Setup_GL-AR750S_pic2.jpg" width="823" height="479">
+<img src="images/howto_router/Setup_GL-AR750S_pic2.jpg" width="823" height="479"><p>
 
+A different setup with using only one public IP would also be possible but would require all traffic to go through the router, not recommended here since we are using a consumer graded router with limited throughput power. It would mean putting a patch cable between the router's LAN and one of the nics on the server. In addition, many forwarding rules would have to be setup in the router to enable ssh, http etc for the machine, so not shown here.
+
+<a href="images/howto_router/Setup_GL-AR750S_pic3.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic3.jpg" width="252" height="189">
+</a><p>
+
+We connect a short TP-cable (green in the picture) between the routers LAN and the dedicated IPMI interface. There is no need for a cross-over cable since the nics are autosensing so a simple patch cable will do, preferably of category 6 or 5e for GbE.
