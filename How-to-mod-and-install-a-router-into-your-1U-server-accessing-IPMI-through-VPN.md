@@ -54,8 +54,8 @@ Okay, now check how the card fits with the servers chassis screw holes, for me i
 <a href="images/howto_router/Setup_GL-AR750S_pic8.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic8.jpg" width="252" height="189">
 </a>
-<a href="images/howto_router/Setup_GL-AR750S_pic8.jpg">
-<img src="images/howto_router/Setup_GL-AR750S_pic8.jpg" width="252" height="189">
+<a href="images/howto_router/Setup_GL-AR750S_pic9.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic9.jpg" width="252" height="189">
 </a>
 
 To be continued...please come back later!
