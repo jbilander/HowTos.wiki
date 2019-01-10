@@ -56,9 +56,9 @@ Okay, now check how the card fits with the servers chassis screw holes, for me i
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic9.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic9.jpg" width="252" height="189">
-</a>
+</a><p>
 I put some insulation on the edge of the card to insulate the electronics from the other card, the LSI SAS 9207-8i controller card, that is fitted in the second slot on top of the router card. 
-
+<p>
 <a href="images/howto_router/Setup_GL-AR750S_pic10.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic10.jpg" width="252" height="189">
 </a>
@@ -73,5 +73,5 @@ I put some insulation on the edge of the card to insulate the electronics from t
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic14.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic14.jpg" width="252" height="189">
-</a>
+</a><p>
 To be continued...please come back later!
