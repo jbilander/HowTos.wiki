@@ -130,7 +130,7 @@ Okay, now slide the two shrink tubes over the joints and heat with a heat gun or
 <img src="images/howto_router/Setup_GL-AR750S_pic29.jpg" width="189" height="252">
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic30.jpg">
-<img src="images/howto_router/Setup_GL-AR750S_pic27.jpg" width="189" height="252">
+<img src="images/howto_router/Setup_GL-AR750S_pic30.jpg" width="189" height="252">
 </a>
 
 To be continued...please come back later!
