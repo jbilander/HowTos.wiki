@@ -171,6 +171,8 @@ Now, plug your client computer into the router's LAN with a network cable and di
 
 Okay, all set, now point your browser to http://192.168.8.1 and turn of the router's wifi, choose a strong password for your router...
 
+**Step 1 Turn wifi off**
+
 <a href="images/howto_router/Setup_GL-AR750S_pic38.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic38.jpg" width="275" height="179">
 </a>
@@ -185,6 +187,39 @@ Okay, all set, now point your browser to http://192.168.8.1 and turn of the rout
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic42.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic42.jpg" width="275" height="179">
+</a>
+
+**Step 2 Upgrade router firmware**
+
+<a href="images/howto_router/Setup_GL-AR750S_pic43.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic43.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic44.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic44.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic45.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic45.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic46.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic46.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic47.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic47.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic48.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic48.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic49.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic49.jpg" width="275" height="179">
+</a>
+
+**Step 3 Set the your timezone**
+
+<a href="images/howto_router/Setup_GL-AR750S_pic50.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic50.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic51.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic51.jpg" width="275" height="179">
 </a>
 
 *** 
