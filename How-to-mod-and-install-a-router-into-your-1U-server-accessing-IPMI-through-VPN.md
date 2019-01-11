@@ -120,5 +120,17 @@ Now, I will crimp these cables together, but soldering is also an option or mayb
 <a href="images/howto_router/Setup_GL-AR750S_pic27.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic27.jpg" width="189" height="252">
 </a>
+<p>
+Okay, now slide the two shrink tubes over the joints and heat with a heat gun or using your iron gently. Then do the same with the larger shrink tube. And there we go, one nice cable ready for use.
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_pic28.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic28.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic29.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic29.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic30.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic27.jpg" width="189" height="252">
+</a>
 
 To be continued...please come back later!
