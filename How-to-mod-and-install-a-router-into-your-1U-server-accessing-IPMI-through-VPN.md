@@ -213,7 +213,7 @@ Okay, all set, now point your browser to http://192.168.8.1 and turn of the rout
 <img src="images/howto_router/Setup_GL-AR750S_pic49.jpg" width="275" height="179">
 </a>
 
-**Step 3 Set the your timezone**
+**Step 3 Set your timezone**
 
 <a href="images/howto_router/Setup_GL-AR750S_pic50.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic50.jpg" width="275" height="179">
@@ -222,6 +222,44 @@ Okay, all set, now point your browser to http://192.168.8.1 and turn of the rout
 <img src="images/howto_router/Setup_GL-AR750S_pic51.jpg" width="275" height="179">
 </a>
 
-*** 
+**Step 4 Configure VPN**
+
+We have two options here, using OpenVPN or WireGuard. Looking at the OpenVPN option we can see that only SHA-1 is available as an encryption option and SHA-1 is considered weak nowadays...
+
+<a href="images/howto_router/Setup_GL-AR750S_pic52.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic52.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic53.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic53.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic54.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic54.jpg" width="275" height="179">
+</a>
+<p>
+Let's set up a Wireguard server instead, although it is in beta release at the moment. Click through the wizard, I entered my client machine name in as the name for the WireGuard client. Then copy the plain text information into a text file. We will need it later when configuring the client.
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_pic55.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic55.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic56.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic56.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic57.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic57.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic58.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic58.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic59.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic59.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic60.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic60.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic61.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic61.jpg" width="275" height="179">
+</a>
+
+***
 
 To be continued...please come back later!
