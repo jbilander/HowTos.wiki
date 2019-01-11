@@ -333,9 +333,6 @@ Start by connecting a patch cable between the Router LAN and the dedicated IPMI 
 
 Now we can see that the IPMI interface got the IP 192.168.8.144, however I want the address to always be 192.168.8.2 for the IPMI interface so let's configure a static infinite dhcp lease with this address instead. Go to **More Settings -> Advanced** and login to that web interface with your router password, then choose **Network -> DHCP and DNS**. Scroll down and enter **192.168.8.2** and **infinite** as lease time and click **Save & Apply**
 
-<a href="images/howto_router/Setup_GL-AR750S_pic73.jpg">
-<img src="images/howto_router/Setup_GL-AR750S_pic73.jpg" width="275" height="179">
-</a>
 <a href="images/howto_router/Setup_GL-AR750S_pic74.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic74.jpg" width="275" height="179">
 </a>
