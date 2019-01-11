@@ -325,12 +325,32 @@ Now it is time for configuring IPMI...
 
 **Step 6 Connect LAN cable and configure IPMI**
 
-Start by connecting a patch cable between the Router LAN and the dedicated IPMI GbE LAN port, like this, green cable, I will use a shorter one later on to keep it nice and tidy...
+Start by connecting a patch cable between the Router LAN and the dedicated IPMI GbE LAN port, like this, green cable, I will use a shorter one later on when this server gets rack mounted, to keep it nice and tidy...
 
 <a href="images/howto_router/Setup_GL-AR750S_pic73.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic73.jpg" width="275" height="179">
 </a>
 
+Now we can see that the IPMI interface got the IP 192.168.8.144, however I want the address to always be 192.168.8.2 for the IPMI interface so let's configure a static infinite dhcp lease with this address instead. Go to **More Settings -> Advanced** and login to that web interface with your router password, then choose **Network -> DHCP and DNS**. Scroll down and enter **192.168.8.2** and **infinite** as lease time and click **Save & Apply**
+
+<a href="images/howto_router/Setup_GL-AR750S_pic73.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic73.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic74.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic74.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic75.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic75.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic76.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic76.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic77.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic77.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic78.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic78.jpg" width="275" height="179">
+</a>
 
 ***
 
