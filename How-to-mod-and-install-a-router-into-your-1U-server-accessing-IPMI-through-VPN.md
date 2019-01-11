@@ -132,5 +132,29 @@ Okay, now slide the two shrink tubes over the joints and heat with a heat gun or
 <a href="images/howto_router/Setup_GL-AR750S_pic30.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic30.jpg" width="189" height="252">
 </a>
+<p>
+Okay, let's wire it up, unplug your machine first...
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_pic31.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic31.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic32.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic32.jpg" width="252" height="189">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic33.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic33.jpg" width="189" height="252">
+</a>
+<p>
+...and with the power cord plugged in we can see the green light from the router working as expected :)
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_pic34.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic34.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic35.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic35.jpg" width="252" height="189">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic36.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic36.jpg" width="189" height="252">
+</a>
 
 To be continued...please come back later!
