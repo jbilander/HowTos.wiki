@@ -97,7 +97,28 @@ Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 
 <img src="images/howto_router/Setup_GL-AR750S_pic20.jpg" width="252" height="189">
 </a>
 <p>
+Now, I will crimp these cables together, but soldering is also an option or maybe do both. It is important to check that the usb cable's polarity is correct, meaning red goes to positive and black to GND, sometimes the colors can be mixed up inside the cable but this cable was correct. I also double checked the red cable on the WOL-cable was +5V with a multimeter, so just crimp red to red and black to black. Grab your favorite crimp tool and start crimping. Remember to add shrink tubes before crimping, I used two for insulating the separate cables and then one larger to go on top of those two to make the joint sturdy. 
 </p>
-
+<a href="images/howto_router/Setup_GL-AR750S_pic21.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic21.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic22.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic22.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic23.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic23.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic24.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic24.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic25.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic25.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic26.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic26.jpg" width="189" height="252">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic27.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic27.jpg" width="189" height="252">
+</a>
 
 To be continued...please come back later!
