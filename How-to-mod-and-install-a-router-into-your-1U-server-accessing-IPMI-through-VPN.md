@@ -98,7 +98,7 @@ Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 
 <img src="images/howto_router/Setup_GL-AR750S_pic20.jpg" width="252" height="189">
 </a>
 <p>
-Now, I will crimp these cables together, but soldering is also an option or maybe do both. It is important to check that the usb cable's polarity is correct, meaning red goes to positive and black to GND, sometimes the colors can be mixed up inside the cable but this cable was correct. I also double checked the red cable on the WOL-cable was +5V with a multimeter, so just crimp red to red and black to black. Grab your favorite crimp tool and start crimping. Remember to add shrink tubes before crimping, I used two for insulating the separate cables and then one larger to go on top of those two to make the joint sturdy. 
+Now, I will crimp these cables together, but soldering is also an option or maybe do both. It is important to check that the usb cable's polarity is correct, meaning red goes to positive and black to GND, sometimes the colors can be mixed up inside the cable but this cable was correct. I also double checked the red cable on the WOL-cable was +5V with a multimeter, so just crimp red to red and black to black. Grab your favorite crimp tool and start crimping. Remember to add shrink tubes before crimping the cables together, I used two for insulating the separate wires and then one larger to go on top of those two to make the joint sturdy. 
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic21.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic21.jpg" width="189" height="252">
@@ -169,7 +169,7 @@ Now, plug your client computer into the router's LAN with a network cable and di
 
 ### Configure your router
 
-Okay, all set, now point your browser to http://192.168.8.1 and turn of the router's wifi, choose a strong password for your router...
+Okay, all set, now point your browser to http://192.168.8.1 and turn off the router's wifi, choose a strong password for your router...
 
 **Step 1 Turn wifi off**
 
