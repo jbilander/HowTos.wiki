@@ -6,6 +6,9 @@ This guide will show you how to install a router card in a 1U Supermicro-server 
 <a href="images/howto_router/Setup_GL-AR750S_pic1.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic1.jpg" width="189" height="252">
 </a>
+<a href="images/howto_router/Setup_GL-AR750S_pic36.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic36.jpg" width="189" height="252">
+</a>
 <p>
 Supermicro motherboard with legacy stand-by +5V, 2-3 ampere output, WOL (Wake-On LAN) connector (jstby1).
 
