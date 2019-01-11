@@ -349,6 +349,40 @@ Now we can see that the IPMI interface got the IP 192.168.8.144, however I want 
 <img src="images/howto_router/Setup_GL-AR750S_pic78.jpg" width="275" height="179">
 </a>
 
+For the IPMI to assigned the new IP address you will have to unplug and re-plug the LAN cable so that the new address is picked-up. Then point your browser to http://192.168.8.2 and you will be greeted with the IPMI web interface
+
+You can click to "Allow popups from this site" in chrome, then login with the default Username: ADMIN Password: ADMIN
+
+<a href="images/howto_router/Setup_GL-AR750S_pic79.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic79.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic80.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic80.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic81.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic81.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic82.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic82.jpg" width="275" height="179">
+</a>
+
+We can see that we got no readings here, but that is because my server is powered down at the moment :)
+
+Now, change the password to a new strong password, I recommend you to not use the same as the router got for security reasons, should the router password get compromised. I also set the Network config to be **Dedicated LAN** since I don't want the _Shared NCSI_ nor _Fail Over_ mode enabled. 
+
+<a href="images/howto_router/Setup_GL-AR750S_pic83.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic83.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic84.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic84.jpg" width="275" height="179">
+</a>
+
+Upgrade your IPMI firmware if you are not on the latest already.
+
+That's it, now the only thing left to do is to configure the router with a public static ip later on when this server goes to co-location hosting, and of course the same goes for one of the nics that will be used for ssh, http etc. I will guard that interface with the internal Ubuntu firewall and maybe set up nic teaming as well using both nics.
+
+Remember to regularly update the router and the IPMI firmware when/if new stable releases are out, especially the router since WireGuard is in beta at the moment. 
+
 ***
 
-To be continued...please come back later!
+That'a all folks, now time to grab some coffee!
