@@ -22,6 +22,7 @@ This setup will make use of two public static IPs
 <p>
 A different setup with using only one public IP would also be possible but would require all traffic to go through the router, not recommended here since we are using a consumer grade router with limited throughput capability. It would mean putting a patch cable between the router's LAN and one of the nics on the server. In addition, many forwarding rules would have to be setup in the router to enable ssh, http etc for the machine, so not shown here.
 </p>
+
 ### Okay, Let's start modding the router. 
 
 The router I've got is a small consumer router from GL-iNet called Slate (GL-AR750S). 
@@ -157,9 +158,35 @@ Okay, let's wire it up, unplug your machine first...
 <img src="images/howto_router/Setup_GL-AR750S_pic36.jpg" width="189" height="252">
 </a>
 <p>
-Now, plug your client computer into the router's LAN with a network cable and turn off any wifi you got running on that machine. Now you should get a 192.168.8.X address through dhcp and be able to point your browser to 192.168.8.1 to start configure the router
+Now, plug your client computer into the router's LAN with a network cable and disconnect any wifi you got running on that machine. Now you should get a 192.168.8.X address through dhcp and be able to point your browser to 192.168.8.1 to start configure the router
+</p>
 <a href="images/howto_router/Setup_GL-AR750S_pic37.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic37.jpg" width="252" height="189">
 </a>
 </p>
+
+***
+
+### Configure your router
+
+Okay, all set, now point your browser to http://192.168.8.1 and turn of the router's wifi, choose a strong password for your router...
+
+<a href="images/howto_router/Setup_GL-AR750S_pic38.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic38.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic39.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic39.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic40.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic40.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic41.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic41.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic42.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic42.jpg" width="275" height="179">
+</a>
+
+*** 
+
 To be continued...please come back later!
