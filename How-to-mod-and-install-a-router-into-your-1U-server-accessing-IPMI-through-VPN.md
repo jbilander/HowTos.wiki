@@ -284,7 +284,7 @@ Now point your browser to https://tunsafe.com/ and download the Tunsafe client, 
 </a>
 <p>
 <a href="images/howto_router/Setup_GL-AR750S_pic65.png">
-<img src="images/howto_router/Setup_GL-AR750S_pic65.png" width="230" height="179">
+<img src="images/howto_router/Setup_GL-AR750S_pic65.png" width="275" height="179">
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic66.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic66.jpg" width="230" height="179">
