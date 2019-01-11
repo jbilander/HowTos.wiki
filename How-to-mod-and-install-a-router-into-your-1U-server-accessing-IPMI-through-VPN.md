@@ -5,7 +5,8 @@ This guide will show you how to install a router card in a 1U Supermicro-server 
 
 <a href="images/howto_router/Setup_GL-AR750S_pic1.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic1.jpg" width="189" height="252">
-</a><p>
+</a>
+<p>
 Supermicro motherboard with legacy stand-by +5V, 2-3 ampere output, WOL (Wake-On LAN) connector (jstby1).
 
 The nice thing with using the legacy +5V stand-by WOL (Wake On Lan) connector on the motherboard is that if the server goes down and is unreachable through normal SSH we can still access the IPMI interface through VPN since the router is powered independently and delivers power even though the machine is turned off. The machine only needs the power cord connected for the stand-by connector to deliver +5V to the router. Checking the specs of my motherboard the stand-by connector can deliver 2-3 amps which is more than enough for powering the router I've got for this mod, (+5V 2-amps).
@@ -16,11 +17,11 @@ This setup will make use of two public static IPs
 
 * One public IP for the router's GbE WAN Port 
 * One public IP for one of the internal GbE Ports of the Supermicro server.
-
-<img src="images/howto_router/Setup_GL-AR750S_pic2.jpg" width="823" height="479"><p>
-
+</p>
+<img src="images/howto_router/Setup_GL-AR750S_pic2.jpg" width="823" height="479">
+<p>
 A different setup with using only one public IP would also be possible but would require all traffic to go through the router, not recommended here since we are using a consumer grade router with limited throughput capability. It would mean putting a patch cable between the router's LAN and one of the nics on the server. In addition, many forwarding rules would have to be setup in the router to enable ssh, http etc for the machine, so not shown here.
-
+</p>
 ### Okay, Let's start modding the router. 
 
 The router I've got is a small consumer router from GL-iNet called Slate (GL-AR750S). 
@@ -42,9 +43,9 @@ Start by gutting the device and get the pcb out...disconnect the antenna cables,
 <a href="images/howto_router/Setup_GL-AR750S_pic5.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic5.jpg" width="252" height="189">
 </a>
-
+<p>
 Okay, now check how the card fits with the servers chassis screw holes, for me it fitted almost directly by using a couple of motherboard standoffs, but I had to make a small plate to line up the second screw hole with the card.
-
+</p>
 <a href="images/howto_router/Setup_GL-AR750S_pic6.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic6.jpg" width="252" height="189">
 </a>
@@ -56,9 +57,10 @@ Okay, now check how the card fits with the servers chassis screw holes, for me i
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic9.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic9.jpg" width="252" height="189">
-</a><p>
-I put some insulation on the edge of the card to insulate the electronics from the other card, the LSI SAS 9207-8i controller card, that is fitted in the second slot on top of the router card. 
+</a>
 <p>
+I put some insulation on the edge of the card to insulate the electronics from the other card, the LSI SAS 9207-8i controller card, that is fitted in the second slot on top of the router card.
+</p> 
 <a href="images/howto_router/Setup_GL-AR750S_pic10.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic10.jpg" width="252" height="189">
 </a>
@@ -74,7 +76,8 @@ I put some insulation on the edge of the card to insulate the electronics from t
 <a href="images/howto_router/Setup_GL-AR750S_pic14.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic14.jpg" width="252" height="189">
 </a><p>
-Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 and cut it in half together with the usb cable that came with the router.
+Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 and cut it in half. The same goes for the usb cable that came with the router, strip the cables with your favorite wire stripper.
+</p>
 <a href="images/howto_router/Setup_GL-AR750S_pic15.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic15.jpg" width="252" height="189">
 </a>
@@ -92,7 +95,9 @@ Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 
 </a>
 <a href="images/howto_router/Setup_GL-AR750S_pic20.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic20.jpg" width="252" height="189">
-</a><p>
+</a>
+<p>
+</p>
 
 
 To be continued...please come back later!
