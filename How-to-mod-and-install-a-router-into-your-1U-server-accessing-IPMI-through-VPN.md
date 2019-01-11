@@ -156,5 +156,10 @@ Okay, let's wire it up, unplug your machine first...
 <a href="images/howto_router/Setup_GL-AR750S_pic36.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic36.jpg" width="189" height="252">
 </a>
-
+<p>
+Now, plug your client computer into the router's LAN with a network cable and turn off any wifi you got running on that machine. Now you should get a 192.168.8.X address through dhcp and be able to point your browser to 192.168.8.1 to start configure the router
+<a href="images/howto_router/Setup_GL-AR750S_pic37.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic37.jpg" width="252" height="189">
+</a>
+</p>
 To be continued...please come back later!
