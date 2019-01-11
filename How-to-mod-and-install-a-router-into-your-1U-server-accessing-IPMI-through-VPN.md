@@ -12,7 +12,7 @@ This guide will show you how to install a router card in a 1U Supermicro-server 
 <p>
 SuperServer SYS-1027R-WRF (Motherboard: X9DRW-iF) with legacy stand-by +5V, 3 ampere output, WOL (Wake-On LAN) connector (jstby1).
 
-The nice thing with using the legacy +5V stand-by WOL (Wake On Lan) connector on the motherboard is that if the server goes down and is unreachable through normal SSH we can still access the IPMI interface through VPN since the router is powered independently and delivers power even though the machine is turned off. The machine only needs the power cord connected for the stand-by connector to deliver +5V to the router. Checking the specs of my motherboard the stand-by connector can deliver 3 amps which is more than enough for powering the router I've got for this mod, (+5V 2-amps).
+The nice thing with using the legacy +5V stand-by WOL (Wake On Lan) connector on the motherboard is that if the server goes down and is unreachable through normal SSH we can still access the IPMI interface through VPN since the router is powered independently and is powered even though the machine is turned off. The machine only needs the power cord connected for the stand-by connector to deliver +5V to the router. Checking the specs of my motherboard the stand-by connector can deliver 3 amps which is more than enough for powering the router I've got for this mod, (+5V 2-amps).
 
 Please note, this setup is not for someone having a whole serverfarm to administer, but for someone having a single 1U-server at a co-location site who doesn't want to pay extra for hosting an external firewall/router. Physical rack space is typically charged by number of Units you need in the cabinet. We will only need 1U with this solution.
 
