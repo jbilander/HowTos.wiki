@@ -122,7 +122,7 @@ Now, I will crimp these cables together, but soldering is also an option or mayb
 <img src="images/howto_router/Setup_GL-AR750S_pic27.jpg" width="189" height="252">
 </a>
 <p>
-Okay, now slide the two shrink tubes over the joints and heat with a heat gun or using your iron gently. Then do the same with the larger shrink tube. And there we go, one nice cable ready for use.
+Okay, now slide the two shrink tubes over the joints and heat with a heat gun or using your iron gently. Then do the same with the larger shrink tube. And there we go, one nice cable made ready for use.
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic28.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic28.jpg" width="189" height="252">
@@ -190,7 +190,12 @@ Okay, all set, now point your browser to http://192.168.8.1 and turn of the rout
 </a>
 
 **Step 2 Upgrade router firmware**
-
+<p>
+Plug your internet WAN cable into the router's WAN port (yellow cable here). I get up to 5 public dynamic IPs (dhcp assigned) from my ISP where I do this setup. The router will automatically get a public IP and now I can upgrade the router online... 
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_wan_pic.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_wan_pic.jpg" width="275" height="179">
+</a>
 <a href="images/howto_router/Setup_GL-AR750S_pic43.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic43.jpg" width="275" height="179">
 </a>
@@ -222,7 +227,7 @@ Okay, all set, now point your browser to http://192.168.8.1 and turn of the rout
 <img src="images/howto_router/Setup_GL-AR750S_pic51.jpg" width="275" height="179">
 </a>
 
-**Step 4 Configure VPN**
+**Step 4 Configure VPN Server**
 
 We have two options here, using OpenVPN or WireGuard. Looking at the OpenVPN option we can see that only SHA-1 is available as an encryption option and SHA-1 is considered weak nowadays...
 
@@ -259,6 +264,18 @@ Let's set up a Wireguard server instead, although it is in beta release at the m
 <a href="images/howto_router/Setup_GL-AR750S_pic61.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic61.jpg" width="275" height="179">
 </a>
+
+**Step 5 Install and configure a WireGuard VPN Client**
+
+Time to install a WireGuard client, I will do this with the Tunsafe client for Windows. Unplug the LAN cable from the Router and your client machine leaving only the WAN connected to the router (yellow cable in pic). Enable your internet connection again for the client (wifi or cable connection) so that we can download the Tunsafe software and try to access our router from the outside through WireGuard VPN :)
+
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic62.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic62.jpg" width="275" height="179">
+</a>
+
+
+
 
 ***
 
