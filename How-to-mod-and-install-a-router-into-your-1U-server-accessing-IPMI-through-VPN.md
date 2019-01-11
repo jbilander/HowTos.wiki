@@ -273,9 +273,23 @@ Time to install a WireGuard client, I will do this with the Tunsafe client for W
 <a href="images/howto_router/Setup_GL-AR750S_pic62.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic62.jpg" width="275" height="179">
 </a>
-
-
-
+<p>
+Now point your browser to https://tunsafe.com/ and download the Tunsafe client, install both the Client and the Tunsafe-TAP Ethernet Adapter...
+</p>
+<a href="images/howto_router/Setup_GL-AR750S_pic63.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic63.jpg" width="275" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic64.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic64.jpg" width="230" height="179">
+</a>
+<p>
+<a href="images/howto_router/Setup_GL-AR750S_pic65.png">
+<img src="images/howto_router/Setup_GL-AR750S_pic65.png" width="230" height="179">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic66.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic66.jpg" width="230" height="179">
+</a>
+</p>
 
 ***
 
