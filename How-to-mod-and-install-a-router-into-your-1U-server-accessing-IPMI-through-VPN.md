@@ -42,7 +42,7 @@ The router I've got is a small consumer router from GL-iNet called Slate (GL-AR7
 * Firmware Version: OpenWrt 18.06.1 r7258-5eb055306f / LuCI openwrt-18.06 branch (git-18.196.56128-9112198)
 * Kernel Version: 4.9.109
 
-Start by gutting the device and get the pcb out...disconnect the antenna cables, we will not use the wifi feature and will disable that in the router config later on
+Start by gutting the device and get the pcb out...disconnect the antenna cables, we will not use the wifi feature and will disable that in the router config later on.
 
 <a href="images/howto_router/Setup_GL-AR750S_pic5.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic5.jpg" width="252" height="189">
@@ -101,7 +101,7 @@ Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 
 <img src="images/howto_router/Setup_GL-AR750S_pic20.jpg" width="252" height="189">
 </a>
 <p>
-Now, I will crimp these cables together, but soldering is also an option or maybe do both. It is important to check that the usb cable's polarity is correct, meaning red goes to positive and black to GND, sometimes the colors can be mixed up inside the cable but this cable was correct. I also double checked the red cable on the WOL-cable was +5V with a multimeter, so just crimp red to red and black to black. Grab your favorite crimp tool and start crimping. Remember to add shrink tubes before crimping the cables together, I used two for insulating the separate wires and then one larger to go on top of those two to make the joint sturdy. 
+Now, I will crimp these cables together, but soldering is also an option or maybe do both. It is important to check that the usb cable's polarity is correct, meaning red goes to positive and black to GND, sometimes the wire colors can be mixed up inside the cable but this cable was correct. I also double checked the red wire on the WOL-cable was +5V with a multimeter, so just crimp red to red and black to black. Grab your favorite crimp tool and start crimping. Remember to add shrink tubes before crimping the cables together, I used two for insulating the separate wires and then one larger to go on top of those two to make the joint sturdy. 
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic21.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic21.jpg" width="189" height="252">
@@ -137,7 +137,7 @@ Okay, now slide the two shrink tubes over the joints and heat with a heat gun or
 <img src="images/howto_router/Setup_GL-AR750S_pic30.jpg" width="189" height="252">
 </a>
 <p>
-Okay, let's wire it up, unplug your machine first...
+Okay, let's hook it up, unplug your machine first...
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic31.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic31.jpg" width="189" height="252">
@@ -161,7 +161,7 @@ Okay, let's wire it up, unplug your machine first...
 <img src="images/howto_router/Setup_GL-AR750S_pic36.jpg" width="189" height="252">
 </a>
 <p>
-Now, plug your client computer into the router's LAN with a network cable and disconnect any wifi you got running on that machine. Now you should get a 192.168.8.X address through dhcp and be able to point your browser to 192.168.8.1 to start configure the router
+Now, plug your client computer into the router's LAN with a network cable and disconnect any wifi you got running on that machine. Now you should get a 192.168.8.X address through dhcp and be able to point your browser to 192.168.8.1 to start configure the router.
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic37.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic37.jpg" width="252" height="189">
@@ -244,7 +244,7 @@ We have two options here, using OpenVPN or WireGuard. Looking at the OpenVPN opt
 <img src="images/howto_router/Setup_GL-AR750S_pic54.jpg" width="275" height="179">
 </a>
 <p>
-Let's set up a Wireguard server instead, although it is in beta release at the moment. Click through the wizard, I entered my client machine name in as the name for the WireGuard client. Then copy the plain text information into a text file. We will need it later when configuring the client.
+Let's set up a WireGuard server instead, although it is in beta release at the moment. Click through the wizard, I entered my client machine name in as the name for the WireGuard client. Then copy the plain text information into a text file. We will need it later when configuring the client.
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic55.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic55.jpg" width="275" height="179">
@@ -334,7 +334,7 @@ Start by connecting a patch cable between the Router LAN and the dedicated IPMI 
 <img src="images/howto_router/Setup_GL-AR750S_pic73.jpg" width="275" height="179">
 </a>
 
-Now we can see that the IPMI interface got the IP 192.168.8.144, however I want the address to always be 192.168.8.2 for the IPMI interface so let's configure a static infinite dhcp lease with this address instead. Go to **More Settings -> Advanced** and login to that web interface with your router password, then choose **Network -> DHCP and DNS**. Scroll down and enter **192.168.8.2** and **infinite** as lease time and click **Save & Apply**
+Now we can see that the IPMI interface got the IP 192.168.8.144, however I want the address to always be 192.168.8.2 for the IPMI interface so let's configure a static infinite dhcp lease with this address instead. Go to **More Settings -> Advanced** and login to that web interface with your router password, then choose **Network -> DHCP and DNS**. Scroll down and enter **192.168.8.2** and **infinite** as lease time and click **Save & Apply**.
 
 <a href="images/howto_router/Setup_GL-AR750S_pic74.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic74.jpg" width="275" height="179">
@@ -352,7 +352,7 @@ Now we can see that the IPMI interface got the IP 192.168.8.144, however I want 
 <img src="images/howto_router/Setup_GL-AR750S_pic78.jpg" width="275" height="179">
 </a>
 
-For the IPMI to assigned the new IP address you will have to unplug and re-plug the LAN cable so that the new address is picked-up. Then point your browser to http://192.168.8.2 and you will be greeted with the IPMI web interface
+For the IPMI to assigned the new IP address you will have to unplug and re-plug the LAN cable so that the new address is picked-up. Then point your browser to http://192.168.8.2 and you will be greeted with the IPMI web interface.
 
 You can click to "Allow popups from this site" in chrome, then login with the default Username: ADMIN Password: ADMIN
 
