@@ -273,9 +273,9 @@ Time to install a WireGuard client, I will do this with the Tunsafe client for W
 <a href="images/howto_router/Setup_GL-AR750S_pic62.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic62.jpg" width="275" height="179">
 </a>
-<p>
-Now point your browser to https://tunsafe.com/ and download the Tunsafe client, install both the Client and the Tunsafe-TAP Ethernet Adapter...
-</p>
+
+Now point your browser to https://tunsafe.com and download the Tunsafe client, install both the Client and the Tunsafe-TAP Ethernet Adapter...
+
 <a href="images/howto_router/Setup_GL-AR750S_pic63.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic63.jpg" width="275" height="179">
 </a>
@@ -290,6 +290,47 @@ Now point your browser to https://tunsafe.com/ and download the Tunsafe client, 
 <img src="images/howto_router/Setup_GL-AR750S_pic66.jpg" width="230" height="179">
 </a>
 </p>
+
+Start the Tunsafe client and click **Edit Config**. Now you will see the default config file, copy your config from the text file we saved before. Alter 10.0.0.2/32 to 10.0.0.2/24 since Tunsafe can't handle /32, and save the new configuration file. The Endpoint is your router's public IP address.
+
+<a href="images/howto_router/Setup_GL-AR750S_pic67.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic67.jpg" width="234" height="185">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic68.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic68.jpg" width="263" height="181">
+</a>
+<a href="images/howto_router/Setup_GL-AR750S_pic69.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic69.jpg" width="290" height="145">
+</a>
+
+Now, try to connect by pressing **Connect**
+
+I got this error message at first:  _UdpSocketWin32::Write error 0xC000023D_
+
+It turns out I had to reset winsock. To do that open an elevated command prompt:
+
+<img src="images/howto_router/Setup_GL-AR750S_pic70.jpg" width="421" height="152">
+
+and type: **netsh winsock reset** and hit Enter. Reboot the computer and then try connecting again.
+
+<img src="images/howto_router/Setup_GL-AR750S_pic71.jpg" width="468" height="358">
+
+Nice it works now :) Let's point our browser to http://192.168.8.1 once again, yes it should work now with traffic going through the VPN connection...and Voila it does! Let's check the VPN Server page: 
+
+<a href="images/howto_router/Setup_GL-AR750S_pic72.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic72.jpg" width="275" height="179">
+</a>
+
+Now it is time for configuring IPMI...
+
+**Step 6 Connect LAN cable and configure IPMI**
+
+Start by connecting a patch cable between the Router LAN and the dedicated IPMI GbE LAN port, like this, green cable, I will use a shorter one later on to keep it nice and tidy...
+
+<a href="images/howto_router/Setup_GL-AR750S_pic73.jpg">
+<img src="images/howto_router/Setup_GL-AR750S_pic73.jpg" width="275" height="179">
+</a>
+
 
 ***
 
