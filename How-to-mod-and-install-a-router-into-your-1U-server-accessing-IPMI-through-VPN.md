@@ -85,7 +85,7 @@ I put some insulation on the edge of the card to insulate the electronics from t
 <a href="images/howto_router/Setup_GL-AR750S_pic14.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic14.jpg" width="252" height="189">
 </a><p>
-Okay time to fix the power cable. I got hold of a cheap WOL-cable for around $2 and cut it in half. The same goes for the usb cable that came with the router, strip the cables with your favorite wire stripper.
+Okay time to fix the power cable. I chose to use the micro usb input here for powering the device rather than soldering to DIY inputs so that I can easily replace this router card should it fail in the future for some reason. I got hold of a cheap WOL-cable for around $2 and cut it in half. The same goes for the usb cable that came with the router, strip the cables with your favorite wire stripper.
 </p>
 <a href="images/howto_router/Setup_GL-AR750S_pic15.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic15.jpg" width="252" height="189">
