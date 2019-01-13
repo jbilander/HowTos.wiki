@@ -38,9 +38,14 @@ The router I've got is a small consumer router from GL-iNet called Slate (GL-AR7
 </a>
 
 * Model: GL-AR750S
-* Architecture: Qualcomm Atheros QCA956X ver 1 rev 0
-* Firmware Version: OpenWrt 18.06.1 r7258-5eb055306f / LuCI openwrt-18.06 branch (git-18.196.56128-9112198)
-* Kernel Version: 4.9.109
+* CPU: Qualcomm Atheros QCA9563, @775MHz SoC
+* Memory: DDRII 128MB
+* DIY Features: UART, GPIO, 3.3V & 5V power port
+* Power Input: 5V/2A
+* Power Consumption: <6W
+* Dimension, Weight: 100mm X 68mm X 24mm, 86g
+
+https://www.gl-inet.com/products/gl-ar750s/
 
 Start by gutting the device and get the pcb out...disconnect the antenna cables, we will not use the wifi feature and will disable that in the router config later on.
 
