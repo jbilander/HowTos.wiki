@@ -393,4 +393,4 @@ Remember to regularly update the router and the IPMI firmware when/if new stable
 
 ***
 
-That'a all folks, now time to grab some coffee!
+That's all folks, now time to grab some coffee!
