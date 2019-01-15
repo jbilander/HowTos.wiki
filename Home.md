@@ -1,7 +1,5 @@
 Welcome to the HowTos wiki!
 
-Welcome to the HowTos wiki!
-
 * https://github.com/jbilander/HowTos/wiki/Setting-up-Git-over-https-with-Apache-on-Ubuntu-Server-18.04-LTS
 
 * https://github.com/jbilander/HowTos/wiki/Clean-Install-Ubuntu-18.04-LTS-on-ZFS-mirror-as-root-filesystem
