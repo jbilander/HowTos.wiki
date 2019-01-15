@@ -985,3 +985,53 @@ Okay, That's it, Enjoy your system running on ZFS :)
 Now it's time for configuring your system, let's start with setting the timezone :)
 
 [How-to-change-timezone-on-Ubuntu-18.04-LTS](https://github.com/jbilander/HowTos/wiki/How-to-change-timezone-on-Ubuntu-18.04-LTS)
+
+
+***
+
+Example Maintenance Window
+
+Turn services off (mysql, apache, etc...) then:
+
+    root@zeus:~# zfs list -t snapshot
+    no datasets available
+
+    root@zeus:~# zfs snapshot rpool/os/ubuntu-1804-lts@snap1
+
+    root@zeus:~# zfs list -t snapshot
+    NAME                             USED  AVAIL  REFER  MOUNTPOINT
+    rpool/os/ubuntu-1804-lts@snap1     0B      -  2.47G  -
+
+    root@zeus:~# apt update
+    root@zeus:~# apt upgrade
+
+If new kernel was installed, make sure you make new grub-install to both MBRs om mirror:
+
+    root@zeus:~# update-grub
+    Generating grub configuration file ...
+    Found linux image: /boot/vmlinuz-4.15.0-43-generic
+    Found initrd image: /boot/initrd.img-4.15.0-43-generic
+    Found linux image: /boot/vmlinuz-4.15.0-42-generic
+    Found initrd image: /boot/initrd.img-4.15.0-42-generic
+    done
+
+    root@zeus:~# grub-install /dev/disk/by-id/scsi-35000c50059545707
+    Installing for i386-pc platform.
+    Installation finished. No error reported.
+
+    root@zeus:~# grub-install /dev/disk/by-id/scsi-35000c50059d8b177
+    Installing for i386-pc platform.
+    Installation finished. No error reported.
+
+All went well, do a reboot:
+
+    root@zeus:~# reboot
+
+    root@zeus:~# uname -a
+    Linux zeus 4.15.0-43-generic #46-Ubuntu SMP Thu Dec 6 14:45:28 UTC 2018 x86_64 x86_64 x86_64 GNU/Linux
+
+destroy snapshot:
+
+    root@zeus:~# zfs destroy rpool/os/ubuntu-1804-lts@snap1
+
+***
