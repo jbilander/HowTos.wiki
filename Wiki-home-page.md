@@ -8,3 +8,5 @@ Welcome to the HowTos wiki!
 
 * https://github.com/jbilander/HowTos/wiki/How-to-mod-and-install-a-router-into-your-1U-server-accessing-IPMI-through-VPN
 * https://github.com/jbilander/HowTos/wiki/How-to-set-up-Uncomplicated-Firewall-(UFW)-on-Ubuntu-18.04-LTS
+
+* https://github.com/jbilander/HowTos/wiki/How-to-install-and-configure-MySQL-on-Ubuntu-18.04-LTS
