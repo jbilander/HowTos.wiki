@@ -426,7 +426,7 @@ Make sure the key is secured only to read access for root:
 
 Since _SSLCertificateChainFile_ is deprecated for Apache 2.4.8 and later, I appended the _CA_bundle.crt_ to my signed crt to get a complete chain.
 
-    root@zeus:/etc/apache2/ssl-stuff# cat Comodo_CA_bundle.crt >> MyCert.crt
+    root@zeus:/etc/apache2/ssl-stuff# cat Comodo_CA_bundle.crt >> Example.crt
 
     root@zeus:/etc/apache2/ssl-stuff# cd
     root@zeus:~#
@@ -465,7 +465,7 @@ To check what domains the certificate is signed for:
 
 and then put in an A-record in DNS to point your domain to your servers public static IP.
 
-All done!!! time to grab some coffee :)
+All done!!! Now time to grab some coffee :)
 
 ***
 
