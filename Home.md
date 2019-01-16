@@ -10,3 +10,4 @@ Welcome to the HowTos wiki!
 * https://github.com/jbilander/HowTos/wiki/How-to-set-up-Uncomplicated-Firewall-(UFW)-on-Ubuntu-18.04-LTS
 
 * https://github.com/jbilander/HowTos/wiki/How-to-install-and-configure-MySQL-on-Ubuntu-18.04-LTS
+* https://github.com/jbilander/HowTos/wiki/How-to-install-Apache-and-configure-virtualhosts-with-http-and-https-on-Ubuntu-18.04-LTS
