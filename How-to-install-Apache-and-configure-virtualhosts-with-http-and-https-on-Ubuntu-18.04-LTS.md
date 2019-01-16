@@ -442,7 +442,7 @@ Restart apache2:
 
 Now try to browse to _https://example.com_
 
-Of course we get a warning here since the certificate is for another domain but by clicking Advanced -> Proceed to example.com (unsafe) we can verify the index page is served through https from the server, and that we get redirected to https://www.example.com 
+Of course we get a warning here since the certificate is for another domain but by clicking _Advanced -> Proceed to example.com (unsafe)_ we can verify the index page is served through https from the server, and that we get redirected to https://www.example.com 
 
 <img src="images/howto_apache2/hello_world_https_pic1.jpg" width="716" height="418">
 <img src="images/howto_apache2/hello_world_https_pic2.jpg" width="716" height="418">
