@@ -96,7 +96,7 @@ Now point your browser to http://www.example.com/info.php
 
 Nice!, php works fine with apache2. On this page you can easily find out how your php environment is configured and what's currently installed and supported. However, we don't want this page to be enabled all the time so let's turn it off by renaming the _info.php_ file:
 
-root@zeus:~# mv /var/www/example/info.php /var/www/example/info.php.off
+    root@zeus:~# mv /var/www/example/info.php /var/www/example/info.php.off
 
 Now if you need to access this page later on just enable it temporarily by renaming the file back to info.php.
 
