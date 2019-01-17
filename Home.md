@@ -1,5 +1,6 @@
 Welcome to the HowTos wiki!
 
+* [How to setup LAMP on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-setup-LAMP-on-Ubuntu-18.04-LTS)
 * [Clean Install Ubuntu 18.04 LTS on ZFS mirror as root filesystem](https://github.com/jbilander/HowTos/wiki/Clean-Install-Ubuntu-18.04-LTS-on-ZFS-mirror-as-root-filesystem)
 * [How to change timezone on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-change-timezone-on-Ubuntu-18.04-LTS)
 * [How to install and configure MySQL on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-install-and-configure-MySQL-on-Ubuntu-18.04-LTS)
