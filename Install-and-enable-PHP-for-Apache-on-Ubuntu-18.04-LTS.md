@@ -2,7 +2,7 @@
 
 In this guide I presume that you have Apache server up and running, otherwise take a look here first:
 
-https://github.com/jbilander/HowTos/wiki/How-to-install-Apache-and-configure-virtualhosts-with-http-and-https-on-Ubuntu-18.04-LTS
+[How to install Apache and configure virtualhosts with http and https on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-install-Apache-and-configure-virtualhosts-with-http-and-https-on-Ubuntu-18.04-LTS)
 
 Having Apache installed and running, let's install PHP 7.2 on Ubuntu 18.04 LTS...
 
