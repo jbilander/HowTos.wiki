@@ -117,9 +117,6 @@ Now, I will crimp these cables together, but soldering is also an option or mayb
 <a href="images/howto_router/Setup_GL-AR750S_pic23.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic23.jpg" width="189" height="252">
 </a>
-<a href="images/howto_router/Setup_GL-AR750S_pic24.jpg">
-<img src="images/howto_router/Setup_GL-AR750S_pic24.jpg" width="189" height="252">
-</a>
 <a href="images/howto_router/Setup_GL-AR750S_pic25.jpg">
 <img src="images/howto_router/Setup_GL-AR750S_pic25.jpg" width="189" height="252">
 </a>
