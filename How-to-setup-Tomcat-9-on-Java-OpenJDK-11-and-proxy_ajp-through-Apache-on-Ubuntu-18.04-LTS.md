@@ -435,11 +435,28 @@ Restart apache for the changes to take effect:
 
 Now point your browser to _http://www.example.com/manager_
 
-Undeploy / /docs /examples
+<a href="images/howto_tomcat/manager_pic1.jpg">
+<img src="images/howto_tomcat/manager_pic1.jpg" width="525" height="471">
+</a>
+<a href="images/howto_tomcat/manager_pic2.jpg">
+<img src="images/howto_tomcat/manager_pic2.jpg" width="525" height="471">
+</a>
+
+Undeploy  _/  /docs /examples_ by clicking _Undeploy_ on them
+
+<a href="images/howto_tomcat/manager_pic3.jpg">
+<img src="images/howto_tomcat/manager_pic3.jpg" width="525" height="471">
+</a>
+
+Checking status in the manager:
+
+<a href="images/howto_tomcat/manager_pic4.jpg">
+<img src="images/howto_tomcat/manager_pic4.jpg" width="525" height="471">
+</a>
 
 OK, almost done now. However, I only wanted that _ProxyPass_ manager mapping to be temporary set so we delete it and restart apache. Also undo the changes we made to _webapps/manager/META-INF/context.xml_ and _conf/tomcat-users.xml_.
 
-For future deployments I will use the autodeploy feature, just copy the war file into the webapps folder, and then make a new ProxyPass directive with mapping set to the newly deployed apps context path.
+For future deployments I will use the autodeploy feature, just copy the war file into the webapps folder, and then make a new ProxyPass directive with mapping set to the deployed apps context path.
 
 In _conf/server.xml_ we can see that the autodeploy feature is enabled by default...
 
