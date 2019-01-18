@@ -1,6 +1,8 @@
 ### How to setup Tomcat 9 on Java OpenJDK 11 and Apache proxy_ajp on Ubuntu 18.04 LTS
 
-<img src="images/howto_tomcat/diagram.jpg" width="904" height="309">
+<a href="images/howto_tomcat/manager_pic4.jpg">
+<img src="images/howto_tomcat/diagram.jpg" width="633" height="216">
+</a>
 
 first become root:
 
