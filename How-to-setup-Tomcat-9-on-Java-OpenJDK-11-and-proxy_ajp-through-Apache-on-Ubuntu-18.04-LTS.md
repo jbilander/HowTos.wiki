@@ -301,7 +301,7 @@ Put the following inside the _tomcat-users_ tag, replace with your prefered user
     <role rolename="manager-gui"/>
     <user username="tomcat" password="s3cret" roles="manager-gui"/>
 
-By default the tomcat Manager is only accessible from a browser running on the same machine as Tomcat. We will modify this restriction temporarily to allow for our client's IP. We need to edit the Manager's context.xml file. For Tomcat v8.5.4 and above, the file <tomcat>/webapps/manager/META-INF/context.xml has to be adjusted:
+By default the tomcat Manager is only accessible from a browser running on the same machine as Tomcat. We will modify this restriction temporarily to allow for our client's IP. We need to edit the Manager's _context.xml_ file. For Tomcat v8.5.4 and above, the file _webapps/manager/META-INF/context.xml_ has to be adjusted:
 
 Looking at the _context.xml_ file:
 
@@ -320,6 +320,8 @@ I change this file to allow for 192.X.X.X addresses, you can also comment out th
     </Context>
 
 When you are finished, save and close the file.
+
+Start Tomcat:
 
     root@zeus:/opt/tomcat# systemctl start tomcat
 
