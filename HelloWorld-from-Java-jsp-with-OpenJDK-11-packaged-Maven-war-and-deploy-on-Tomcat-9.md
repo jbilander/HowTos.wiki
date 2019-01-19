@@ -103,3 +103,20 @@ This creates a pom.xml file, put these lines in the file:
             </plugins>
         </build>
     </project>
+
+<p>
+<a href="images/howto_war/intellij_community_edition_pic11.jpg">
+<img src="images/howto_war/intellij_community_edition_pic11.jpg" width="371" height="225">
+</a>
+</p>
+
+Now create a folder _webapp_ under the folder _src/main_ by right clicking the _main_ folder:
+
+<p>
+<a href="images/howto_war/intellij_community_edition_pic12.jpg">
+<img src="images/howto_war/intellij_community_edition_pic12.jpg" width="345" height="196">
+</a>
+<a href="images/howto_war/intellij_community_edition_pic13.jpg">
+<img src="images/howto_war/intellij_community_edition_pic13.jpg" width="338" height="115">
+</a>
+</p>
