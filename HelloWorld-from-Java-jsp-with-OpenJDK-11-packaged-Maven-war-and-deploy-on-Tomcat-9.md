@@ -104,6 +104,8 @@ This creates a pom.xml file, put these lines in the file:
         </build>
     </project>
 
+Click _Import Changes_:
+
 <p>
 <a href="images/howto_war/intellij_community_edition_pic11.jpg">
 <img src="images/howto_war/intellij_community_edition_pic11.jpg" width="371" height="225">
