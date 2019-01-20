@@ -31,7 +31,7 @@ Download, install and start latest _IntelliJ IDEA Community Edition, version 201
 <img src="images/howto_war/intellij_community_edition_pic2.jpg" width="320" height="200">
 </a>
 
-Create a new project, we call it HelloWorld, make sure the JDK 11 is selected as the Project SDK:
+Create a new project, we'll call it _HelloWorld_, make sure the JDK 11 is selected as the Project SDK:
 
 <a href="images/howto_war/intellij_community_edition_pic3.jpg">
 <img src="images/howto_war/intellij_community_edition_pic3.jpg" width="341" height="250">
@@ -68,7 +68,7 @@ Right click the project folder and _Add framework support... -> Maven_
 </a>
 </p>
 
-This creates a pom.xml file, put these lines in the file:
+This creates a _pom.xml_ file, put these lines in the file:
 
     <?xml version="1.0" encoding="UTF-8"?>
     <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -126,7 +126,7 @@ Now create a folder _webapp_ under the folder _src/main_ by right clicking the _
 </a>
 </p>
 
-Create an index.jsp in the webapp folder and add these lines:
+Create an _index.jsp_ in the _webapp_ folder and add these lines:
 
     <%@ page contentType="text/html;charset=UTF-8" language="java" %>
     <%@ page import="java.util.Date" %>
