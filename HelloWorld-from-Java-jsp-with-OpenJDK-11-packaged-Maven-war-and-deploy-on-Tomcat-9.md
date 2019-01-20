@@ -102,13 +102,16 @@ This creates a pom.xml file, put these lines in the file:
                 </plugin>
             </plugins>
         </build>
+        <properties>
+            <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        </properties>
     </project>
 
 Click _Import Changes_:
 
 <p>
 <a href="images/howto_war/intellij_community_edition_pic11.jpg">
-<img src="images/howto_war/intellij_community_edition_pic11.jpg" width="371" height="225">
+<img src="images/howto_war/intellij_community_edition_pic11.jpg" width="371" height="237">
 </a>
 </p>
 
@@ -122,3 +125,86 @@ Now create a folder _webapp_ under the folder _src/main_ by right clicking the _
 <img src="images/howto_war/intellij_community_edition_pic13.jpg" width="338" height="115">
 </a>
 </p>
+
+Create an index.jsp in the webapp folder and add these lines:
+
+    <%@ page contentType="text/html;charset=UTF-8" language="java" %>
+    <%@ page import="java.util.Date" %>
+    <html>
+    <head>
+        <title>Hello World</title>
+    </head>
+    <body>
+        <h1><% out.print("Hello World!"); %></h1>
+        Today is: <% out.print(new Date().toString()); %>
+    </body>
+    </html>
+
+<p>
+<a href="images/howto_war/intellij_community_edition_pic14.jpg">
+<img src="images/howto_war/intellij_community_edition_pic14.jpg" width="615" height="289">
+</a>
+</p>
+
+Click _Maven_ tab and update with _Reimport All Maven Projects_
+
+<a href="images/howto_war/intellij_community_edition_pic15.jpg">
+<img src="images/howto_war/intellij_community_edition_pic15.jpg" width="615" height="289">
+</a>
+
+Build the _war_ file by double clicking _package_
+
+<a href="images/howto_war/intellij_community_edition_pic16.jpg">
+<img src="images/howto_war/intellij_community_edition_pic16.jpg" width="615" height="289">
+</a>
+
+Maven build console output:
+
+    [INFO] Scanning for projects...
+    [INFO]                                                                         
+    [INFO] ------------------------------------------------------------------------
+    [INFO] Building HelloWorld 1.0-SNAPSHOT
+    [INFO] ------------------------------------------------------------------------
+    [INFO] 
+    [INFO] --- maven-resources-plugin:2.6:resources (default-resources) @ HelloWorld ---
+    [INFO] Copying 0 resource
+    [INFO] 
+    [INFO] --- maven-compiler-plugin:3.8.0:compile (default-compile) @ HelloWorld ---
+    [INFO] Nothing to compile - all classes are up to date
+    [INFO] 
+    [INFO] --- maven-resources-plugin:2.6:testResources (default-testResources) @ HelloWorld ---
+    [INFO] skip non existing resourceDirectory C:\Projects\HelloWorld\src\test\resources
+    [INFO] 
+    [INFO] --- maven-compiler-plugin:3.8.0:testCompile (default-testCompile) @ HelloWorld ---
+    [INFO] Nothing to compile - all classes are up to date
+    [INFO] 
+    [INFO] --- maven-surefire-plugin:2.12.4:test (default-test) @ HelloWorld ---
+    [INFO] No tests to run.
+    [INFO] 
+    [INFO] --- maven-war-plugin:3.2.2:war (default-war) @ HelloWorld ---
+    [INFO] Packaging webapp
+    [INFO] Assembling webapp [HelloWorld] in [C:\Projects\HelloWorld\target\HelloWorld-1.0-SNAPSHOT]
+    [INFO] Processing war project
+    [INFO] Copying webapp resources [C:\Projects\HelloWorld\src\main\webapp]
+    [INFO] Webapp assembled in [83 msecs]
+    [INFO] Building war: C:\Projects\HelloWorld\target\hellofromjava##HelloWorld.war
+    [INFO] ------------------------------------------------------------------------
+    [INFO] BUILD SUCCESS
+    [INFO] ------------------------------------------------------------------------
+    [INFO] Total time: 2.398 s
+    [INFO] Finished at: 2019-01-19T22:13:26+01:00
+    [INFO] Final Memory: 12M/44M
+    [INFO] ------------------------------------------------------------------------
+
+    Process finished with exit code 0
+
+A _war_ file with the name _hellofromjava##HelloWorld.war_ is created. The context path will be _/hellofromjava_ when deployed on tomcat.
+
+https://tomcat.apache.org/tomcat-9.0-doc/config/context.html#Naming
+
+Copy the war file over to the server with WinSCP or similar scp client:
+
+<a href="images/howto_war/intellij_community_edition_pic17.jpg">
+<img src="images/howto_war/intellij_community_edition_pic17.jpg" width="640" height="333">
+</a>
+
