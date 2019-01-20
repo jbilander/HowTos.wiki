@@ -472,6 +472,9 @@ Looking at _logs/catalina.out_ we can see the line:
 
 We can ignore this message. The library referred to is bundled into an OS specific _libtcnative.so_ (or _dll_ for windows) loaded via JNI. It allows Tomcat to use OS functionalities not provided in the Java Runtime (such as sendfile, epoll, OpenSSL, OS level functionality (random number generation, system status, etc), and native process handling (shared memory, NT pipes and Unix sockets). Tomcat will run just fine without it, these features allows making Tomcat a general purpose webserver. We however only use Tomcat as a backend java web container working together with the Apache-webserver, hence we ignore this message.
 
+To build and deploy your own Hello World webapp follow this link:<br />
+[HelloWorld from Java jsp with OpenJDK 11 packaged Maven war and deploy on Tomcat 9](https://github.com/jbilander/HowTos/wiki/HelloWorld-from-Java-jsp-with-OpenJDK-11-packaged-Maven-war-and-deploy-on-Tomcat-9)
+
 That's all folks!!!
 
 ***
