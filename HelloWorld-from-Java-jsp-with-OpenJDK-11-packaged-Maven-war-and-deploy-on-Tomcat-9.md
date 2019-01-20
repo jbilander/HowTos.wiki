@@ -212,11 +212,11 @@ ssh into the server and change ownership of the file:
 
     root@zeus:~# chown tomcat:tomcat hellofromjava##HelloWorld.war
 
-move the file to the webapps folder to get autodeployed:
+Move the file to the webapps folder to get autodeployed:
 
-root@zeus:~# mv hellofromjava##HelloWorld.war /opt/tomcat/webapps/
+    root@zeus:~# mv hellofromjava##HelloWorld.war /opt/tomcat/webapps/
 
-check that it got deployed:
+Check that it got deployed:
 
     root@zeus:~# cd /opt/tomcat/webapps/
 
