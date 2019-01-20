@@ -208,3 +208,65 @@ Copy the war file over to the server with WinSCP or similar scp client:
 <img src="images/howto_war/intellij_community_edition_pic17.jpg" width="640" height="333">
 </a>
 
+ssh into the server and change ownership of the file:
+
+    root@zeus:~# chown tomcat:tomcat hellofromjava##HelloWorld.war
+
+move the file to the webapps folder to get autodeployed:
+
+root@zeus:~# mv hellofromjava##HelloWorld.war /opt/tomcat/webapps/
+
+check that it got deployed:
+
+    root@zeus:~# cd /opt/tomcat/webapps/
+
+    root@zeus:/opt/tomcat/webapps# ls -al
+    total 39
+    drwxr-x--- 5 tomcat tomcat    6 Jan 19 21:12 .
+    drwxr-xr-x 9 root   tomcat   16 Jan 17 19:35 ..
+    drwxr-x--- 4 tomcat tomcat    4 Jan 19 22:19 hellofromjava##HelloWorld
+    -rw-rw-r-- 1 tomcat tomcat 1677 Jan 19 22:19 hellofromjava##HelloWorld.war
+    drwxr-x--- 5 tomcat tomcat    7 Jan 17 19:35 host-manager
+    drwxr-x--- 5 tomcat tomcat    8 Jan 17 19:35 manager
+
+    root@zeus:/opt/tomcat/webapps# cd ..
+    root@zeus:/opt/tomcat# cd logs/
+    root@zeus:/opt/tomcat/logs# tail -20 catalina.out
+    ...
+    19-Jan-2019 22:19:27.625 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/opt/apache-tomcat-9.0.14/webapps/hellofromjava##HelloWorld.war]
+    19-Jan-2019 22:19:27.655 INFO [Catalina-utility-1] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/opt/apache-tomcat-9.0.14/webapps/hellofromjava##HelloWorld.war] has finished in [30] ms
+
+Now, set up the _ProxyPass_ directive in Apache
+
+    root@zeus:/opt/tomcat/logs# vi /etc/apache2/sites-enabled/vhosts-default.conf
+
+    <VirtualHost *:80>
+            ServerName www.example.com
+            DocumentRoot /var/www/example
+            ErrorLog ${APACHE_LOG_DIR}/error.log
+            CustomLog ${APACHE_LOG_DIR}/access.log combined
+            <Directory /var/www/example>
+                    Options Indexes FollowSymLinks
+                    AllowOverride All
+                    Require all granted
+            </Directory>
+            ProxyPass "/hellofromjava" "ajp://127.0.0.1:8009/hellofromjava"
+    </VirtualHost>
+
+Reload the config file:
+
+    root@zeus:/opt/tomcat/logs# systemctl reload apache2
+
+Point your browser to _http://www.example.com/hellofromjava_
+
+<a href="images/howto_war/intellij_community_edition_pic18.jpg">
+<img src="images/howto_war/intellij_community_edition_pic18.jpg" width="600" height="250">
+</a>
+
+Nice, works just fine
+
+To Undeploy just delete the _war_ file:
+
+    root@zeus:/opt/tomcat/webapps# rm hellofromjava##HelloWorld.war
+
+That's all folks!
