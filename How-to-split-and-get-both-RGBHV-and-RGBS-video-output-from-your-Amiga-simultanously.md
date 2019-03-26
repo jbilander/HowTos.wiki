@@ -157,9 +157,46 @@ Let's measure current...
 <a href="images/howto_amiga_split_video/Measuring_current_pic29.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic29.jpg" width="151" height="202">
 </a>
+
+Okay so it seems to hover just above the 100mA which is what you max should pull from your Amiga's 5V pin. If I plug in the external power source (the phone charger) the current drops to 9,5 mA...
+
 <a href="images/howto_amiga_split_video/Measuring_current_pic30.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic30.jpg" width="151" height="202">
 </a>
+
+Now let's test running dual displays, Scart RGB to TV and d-sub vga to the Benq monitor...
+
+<a href="images/howto_amiga_split_video/Duplicate_displays_pic31.jpg">
+<img src="images/howto_amiga_split_video/Duplicate_displays_pic31.jpg" width="202" height="151">
+</a>
+<a href="images/howto_amiga_split_video/Duplicate_displays_pic32.jpg">
+<img src="images/howto_amiga_split_video/Duplicate_displays_pic32.jpg" width="202" height="151">
+</a>
+<a href="images/howto_amiga_split_video/Duplicate_displays_pic33.jpg">
+<img src="images/howto_amiga_split_video/Duplicate_displays_pic33.jpg" width="202" height="151">
+</a>
+<a href="images/howto_amiga_split_video/Duplicate_displays_pic34.jpg">
+<img src="images/howto_amiga_split_video/Duplicate_displays_pic34.jpg" width="202" height="151">
+</a>
+
+And let's measure the current...
+
+With the external power still the same as expected:
+<a href="images/howto_amiga_split_video/Measuring_current_pic35.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic35.jpg" width="151" height="202">
+</a>
+
+Yikes! With the external power disconnected it pulls 155 mA, Well over 100mA...Quick...Let's plug that charger in again!!
+
+<a href="images/howto_amiga_split_video/Measuring_current_pic36.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic36.jpg" width="151" height="202">
+</a>
+
+And then finally a little video clip which shows switching from the flickery PAL High Res laced d-sub to the Scart->hdmi converter that de-interlaces the signal nicely...
+
+
+
+
 
 
 
