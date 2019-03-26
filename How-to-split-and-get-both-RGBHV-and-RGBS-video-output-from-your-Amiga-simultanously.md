@@ -28,8 +28,8 @@ I found this Ugreen VGA Male to 2 Female Video Splitter, on Amazon, that can be 
 <img src="images/howto_amiga_split_video/Ugreen_vga_splitter_spec.jpg" width="202" height="151">
 </a>
 
-Let's mod the RGB->Vga adapter a little :)
 
+### Let's mod the RGB->Vga adapter a little :)
 I used a simple 22 awg wire here, yellow for csync and red for power, and took some inner cable shielding from a vga cable that i butchered and fitted some shrink-tube on the same length. Then soldered it in between pin 10 and 12. And the same for power between pin 23 and 9.
 
 <a href="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic4.jpg">
@@ -74,6 +74,49 @@ Vga out 2:
 </a>
 
 As you can see from the pictures above, csync only on vga port 1 which is a good thing not having to remove pin 12 on the vga cable, just use port 2 for RGBHV, but remember to not plug that vga cable into port 1 by mistake, so maybe remove that pin anyway ;)
+
+Now let's create a temporary d-sub hd15 to Scart cable so we can measure terminated csync. The +5V on pin 9 is not forwarded on the vga out ports of the splitter so I will use Vsync's ~4,5V together with a 100 Ohm resistor to lower the Voltage to more suitable 1-3V for Scart pin 16 RGB mode, and a 330 Ohms resistor to lower the TTL Csync voltage.
+
+<pre>
+15-pin Vga    20-pin Scart
+----------    ------------
+R       1  ->    15
+G       2  ->    11
+B       3  ->     7
+Csync  12  ->    20 (330 Ohm resistor)
+Hsync  13               
+Vsync  14  ->    16 (100 Ohm resistor)
+GND R   6  ->    13
+GND G   7  ->     9
+GND B   8  ->     5
+GND HS  5  ->    17
+GND VS 10  ->    18
+</pre>
+
+Some soldering later...
+
+<a href="images/howto_amiga_split_video/Temp_hd15_to_scart_pic15.jpg">
+<img src="images/howto_amiga_split_video/Temp_hd15_to_scart_pic15.jpg" width="202" height="151">
+</a>
+
+And plug it into the Scart->hdmi converter, Yay it works!!. Let's measure csync and RGB mode input...
+
+Scart RGB, Csync no resistor, Csync 100 Ohm, Csync 330 Ohm...
+ 
+<a href="images/howto_amiga_split_video/Measuring_pin16_scart_RGB_mode_pic16.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin16_scart_RGB_mode_pic16.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin20_scart_csync_pic17.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_pic17.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin20_scart_csync_100_ohm_pic18.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_100_ohm_pic18.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin20_scart_csync_330_ohm_pic19.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_330_ohm_pic19.jpg" width="151" height="202">
+</a>
+
+
 
 
 
