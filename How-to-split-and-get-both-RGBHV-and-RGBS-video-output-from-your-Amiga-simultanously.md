@@ -99,7 +99,7 @@ Some soldering later...
 <img src="images/howto_amiga_split_video/Temp_hd15_to_scart_pic15.jpg" width="202" height="151">
 </a>
 
-And plug it into the Scart->hdmi converter, Yay it works!!. Let's measure csync and RGB mode input...
+And plug it into the Scart->hdmi converter, Yay it works!!. Let's measure csync and RGB mode voltage input...
 
 Scart RGB, Csync no resistor, Csync 100 Ohm, Csync 330 Ohm...
  
@@ -107,7 +107,7 @@ Scart RGB, Csync no resistor, Csync 100 Ohm, Csync 330 Ohm...
 <img src="images/howto_amiga_split_video/Measuring_pin16_scart_RGB_mode_pic16.jpg" width="151" height="202">
 </a>
 <a href="images/howto_amiga_split_video/Measuring_pin20_scart_csync_pic17.jpg">
-<img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_pic17.jpg" width="151" height="202">
+<img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_pic17.jpg" width="202" height="151">
 </a>
 <a href="images/howto_amiga_split_video/Measuring_pin20_scart_csync_100_ohm_pic18.jpg">
 <img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_100_ohm_pic18.jpg" width="151" height="202">
