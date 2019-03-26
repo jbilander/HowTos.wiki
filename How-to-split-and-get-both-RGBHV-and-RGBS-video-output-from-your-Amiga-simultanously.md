@@ -134,13 +134,13 @@ Let's make a real shielded hd15 to Scart cable:
 <img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic24.jpg" width="151" height="202">
 </a>
 
-And plug it in...
+And plug it in:
 
 <a href="images/howto_amiga_split_video/Ugreen_video_splitter_connected_with_scart.jpg">
 <img src="images/howto_amiga_split_video/Ugreen_video_splitter_connected_with_scart.jpg" width="202" height="151">
 </a>
 
-Let's measure current...
+Now, Let's measure current...
 
 <a href="images/howto_amiga_split_video/Measuring_current_pic25.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic25.jpg" width="151" height="202">
@@ -158,7 +158,7 @@ Let's measure current...
 <img src="images/howto_amiga_split_video/Measuring_current_pic29.jpg" width="151" height="202">
 </a>
 
-Okay so it seems to hover just above the 100mA which is what you max should pull from your Amiga's 5V pin. If I plug in the external power source (the phone charger) the current drops to 9,5 mA...
+Okay so it seems to hover just above the 100mA dependent of what you do in wb, open windows etc. 100 mA is what you max should pull from your Amiga's 5V pin. If I plug in the external power source (the phone charger) the current drops to 9,5 mA...
 
 <a href="images/howto_amiga_split_video/Measuring_current_pic30.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic30.jpg" width="151" height="202">
