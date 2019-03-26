@@ -73,7 +73,7 @@ Vga out 2:
 <img src="images/howto_amiga_split_video/Measuring_pin12_csync_vga_port2_pic14.jpg" width="151" height="202">
 </a>
 
-As you can see from the pictures above, csync only on vga port 1 which is a good thing not having to remove pin 12 on the vga cable, just use port 2 for RGBHV, but remember to not plug that vga cable into port 1 by mistake, so maybe remove that pin anyway ;)
+As you can see from the pictures above, csync only on vga port 1 which is a good thing not having to break pin 12 on the vga cable, just use port 2 for RGBHV, but remember to not plug that vga cable into port 1 by mistake, so maybe remove that pin anyway ;)
 
 Now let's create a temporary d-sub hd15 to Scart cable so we can measure terminated csync. The +5V on pin 9 is not forwarded on the vga out ports of the splitter so I will use Vsync's ~4,5V together with a 100 Ohm resistor to lower the Voltage to more suitable 1-3V for Scart pin 16 RGB mode, and a 330 Ohms resistor to lower the TTL Csync voltage.
 
@@ -116,10 +116,50 @@ pin 16: Scart RGB mode, pin 20: Csync no resistor, Csync 100 Ohm, Csync 330 Ohm.
 <img src="images/howto_amiga_split_video/Measuring_pin20_scart_csync_330_ohm_pic19.jpg" width="151" height="202">
 </a>
 
+Let's make a real shielded hd15 to Scart cable:
 
+<a href="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic20.jpg">
+<img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic20.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic21.jpg">
+<img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic21.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic22.jpg">
+<img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic22.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic23.jpg">
+<img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic23.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic24.jpg">
+<img src="images/howto_amiga_split_video/Making_hd15_to_scart_cable_pic24.jpg" width="151" height="202">
+</a>
 
+And plug it in...
 
+<a href="images/howto_amiga_split_video/Ugreen_video_splitter_connected_with_scart.jpg">
+<img src="images/howto_amiga_split_video/Ugreen_video_splitter_connected_with_scart.jpg" width="202" height="151">
+</a>
 
+Let's measure current...
+
+<a href="images/howto_amiga_split_video/Measuring_current_pic25.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic25.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_current_pic26.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic26.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_current_pic27.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic27.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_current_pic28.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic28.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_current_pic29.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic29.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_current_pic30.jpg">
+<img src="images/howto_amiga_split_video/Measuring_current_pic30.jpg" width="151" height="202">
+</a>
 
 
 
