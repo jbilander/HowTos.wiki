@@ -11,3 +11,4 @@ Welcome to the HowTos wiki!
 * [Setting up Git over https with Apache on Ubuntu Server 18.04 LTS](https://github.com/jbilander/HowTos/wiki/Setting-up-Git-over-https-with-Apache-on-Ubuntu-Server-18.04-LTS)
 * [How to setup Tomcat 9 on Java OpenJDK 11 and Apache proxy_ajp on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-setup-Tomcat-9-on-Java-OpenJDK-11-and-Apache-proxy_ajp-on-Ubuntu-18.04-LTS)
 * [HelloWorld from Java jsp with OpenJDK 11 packaged Maven war and deploy on Tomcat 9](https://github.com/jbilander/HowTos/wiki/HelloWorld-from-Java-jsp-with-OpenJDK-11-packaged-Maven-war-and-deploy-on-Tomcat-9)
+* [How to split and get both RGBHV and RGBS video output from your Amiga simultanously](https://github.com/jbilander/HowTos/wiki/How-to-split-and-get-both-RGBHV-and-RGBS-video-output-from-your-Amiga-simultanously)
