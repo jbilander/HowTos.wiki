@@ -45,6 +45,43 @@ I used a simple 22 awg wire here, yellow for csync and red for power, and took s
 <img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic7.jpg" width="151" height="202">
 </a>
 
+Plugged the video splitter and adapter into the Amiga and then started measuring output voltages...
+
+Pin 14 Vsync, Pin 13 Hsync, Pin 12 Csync...
+
+Vga out 1:
+
+<a href="images/howto_amiga_split_video/Measuring_pin14_vsync_vga_port1_pic9.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin14_vsync_vga_port1_pic9.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin13_hsync_vga_port1_pic10.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin13_hsync_vga_port1_pic10.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin12_csync_vga_port1_pic11.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin12_csync_vga_port1_pic11.jpg" width="151" height="202">
+</a>
+
+Vga out 2:
+
+<a href="images/howto_amiga_split_video/Measuring_pin14_vsync_vga_port2_pic12.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin14_vsync_vga_port2_pic12.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin13_hsync_vga_port2_pic13.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin13_hsync_vga_port2_pic13.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/Measuring_pin12_csync_vga_port2_pic14.jpg">
+<img src="images/howto_amiga_split_video/Measuring_pin12_csync_vga_port2_pic14.jpg" width="151" height="202">
+</a>
+
+As you can see from the pictures above, csync only on vga port 1 which is a good thing not having to remove pin 12 on the vga cable, just use port 2 for RGBHV, but remember to not plug that vga cable into port 1 by mistake, so maybe remove that pin anyway ;)
+
+
+
+
+
+
+
+
 
 
 
