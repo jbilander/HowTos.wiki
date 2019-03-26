@@ -25,7 +25,22 @@ I found this Ugreen VGA Male to 2 Female Video Splitter, on Amazon, that can be 
 <img src="images/howto_amiga_split_video/Ugreen_video_splitter_pic1.jpg" width="202" height="151">
 </a>
 
-Let's mod that RGB->Vga adapter a little :)
+Let's mod the RGB->Vga adapter a little :)
+
+I used a simple awg 22 wire here, yellow for csync and red for power, and took some inner cable shielding from a vga cable that i butchered and fitted some shrink-tube on the same length. Then soldered it in between pin 10 and pin 12. And the same for power between pin 23 and 9.
+
+<a href="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic4.jpg">
+<img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic4.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic5.jpg">
+<img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic5.jpg" width="202" height="151">
+</a>
+<a href="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic6.jpg">
+<img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic6.jpg" width="151" height="202">
+</a>
+<a href="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic7.jpg">
+<img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic7.jpg" width="151" height="202">
+</a>
 
 
 
