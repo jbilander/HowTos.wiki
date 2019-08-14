@@ -11,7 +11,7 @@ I use a simple RGB->VGA adapter to my Benq BL912 Monitor.
 <img src="images/howto_amiga_split_video/RGB_to_Vga_adapter_pic3.jpg" width="202" height="151">
 </a>
 
-It uses 15kHz RGBHV from the Amiga and it works great but flickers a lot in PAL High Res laced mode. For simple wb stuff I sometimes want to run this 640x512 interlaced resolution to get more space on the desktop, so I got the cheap scart->hdmi converter that you'll probably seen before. 
+It uses 15kHz RGBHV from the Amiga and it works great but flickers a lot in PAL High Res laced mode. For simple wb stuff I sometimes want to run this 640x512 interlaced resolution to get more space on the desktop, so I got the cheap scart->hdmi converter that you all probably seen before. 
 
 <a href="images/howto_amiga_split_video/Scart_to_hdmi_converter.jpg">
 <img src="images/howto_amiga_split_video/Scart_to_hdmi_converter.jpg" width="151" height="202">
@@ -158,7 +158,7 @@ Now, Let's measure current...
 <img src="images/howto_amiga_split_video/Measuring_current_pic29.jpg" width="151" height="202">
 </a>
 
-Okay so it seems to hover just above the 100mA dependent of what you do in wb, open windows, start a game, etc. 100 mA is what you max should pull from your Amiga's 5V pin. If I plug in the external power source (the phone charger) the current drops to 9,5 mA...It's up to you how you want to do with external powering or not.
+Okay so it seems to hover just above the 100mA dependent of what you do in wb, open windows, start a game, etc. 100 mA is what you max should draw from your Amiga's +5V pin. If I plug in the external power source (the phone charger) the current drops to 9,5 mA...It's up to you how you want to do with external powering or not.
 
 <a href="images/howto_amiga_split_video/Measuring_current_pic30.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic30.jpg" width="151" height="202">
@@ -187,7 +187,7 @@ With the external power still the 9,5 mA as expected:
 <img src="images/howto_amiga_split_video/Measuring_current_pic35.jpg" width="151" height="202">
 </a>
 
-Yikes! With the external power disconnected it pulls 155 mA, Well over 100mA...Quick, Let's re-plug that charger in again!!
+Yikes! With the external power disconnected it draws 155 mA, Well over 100mA...Quick, Let's re-plug that charger in again!!
 
 <a href="images/howto_amiga_split_video/Measuring_current_pic36.jpg">
 <img src="images/howto_amiga_split_video/Measuring_current_pic36.jpg" width="151" height="202">
