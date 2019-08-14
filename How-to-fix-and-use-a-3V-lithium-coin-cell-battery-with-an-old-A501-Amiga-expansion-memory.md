@@ -1,14 +1,18 @@
 ### How to fix and use a 3V lithium coin cell battery with an old A501 Amiga expansion memory
 
-As most A501 memory expansions the battery acid had leaked onto the board and the cadmium had start eating away on the copper.
+Like most A501 memory expansions the battery acid had leaked onto the board and the nasty cadmium had start eating away on the copper.
 
 Cleaning:
 
-Remove affected components, desolder, and clean board with Isopropanol (a.k.a. Isopropyl alcohol or 2-propanol), scraping with a flat screwdriver until clean. Don't be shy using that Isopropanol. You don't want any residues left of the cadmium.
+Remove affected components, desolder, and clean board with Isopropanol (a.k.a. Isopropyl alcohol or 2-propanol), scraping with a flat screwdriver until clean. Don't be shy using that Isopropanol. You don't want to leave any residues of the cadmium on the board.
 
-Since we are going to use a 3V non-rechargable lithium coin cell battery we need to stop the recharging current from flowing to the coin cell. We do that by replacing the R913 resistor with a 1N4148 100V DO-35 diode with the Anode connected to the Battery's positive terminal.
+***
 
-More about this circuit mod on my thread on the EAB forum:
+Since we are going to use a 3V non-rechargeable lithium coin cell battery we need to stop the recharging current from flowing to the coin cell. We do that by replacing the R913 resistor with a _1N4148 DO-35 100V_ diode with the Anode connected to the Battery's positive terminal.
+
+***
+
+More about this circuit and the diode mod on my thread on the EAB-forum:<br />
 http://eab.abime.net/showthread.php?t=98373
 
 <a href="images/howto_amiga_a501/a501_pic1.jpg">
@@ -48,7 +52,9 @@ http://eab.abime.net/showthread.php?t=98373
 <img src="images/howto_amiga_a501/a501_pic12.jpg" width="202" height="151">
 </a>
 
-Now with the area cleaned up time to replace with some new components. Just solder them on there and make sure the tantalum cap bends away from the battery holder
+***
+
+Now with the area cleaned up, time to replace with some new fresh components. Just solder them on there and make sure the tantalum cap bends away from the battery holder
 
 <a href="images/howto_amiga_a501/a501_pic13.jpg">
 <img src="images/howto_amiga_a501/a501_pic13.jpg" width="202" height="151">
@@ -66,12 +72,15 @@ Now with the area cleaned up time to replace with some new components. Just sold
 <img src="images/howto_amiga_a501/a501_pic17.jpg" width="202" height="151">
 </a>
 
+***
+
+
 Now time to measure we get correct voltages with the new components in place:
 
-before R911: 11.94V
-before D912 (after R911): 5.77V
-RTC Vdd: 5.21V (after D912, Machine Powered ON)
-RTC Vdd: 2.78V (Machine Powered OFF, RTC only powered by battery)
+* before R911: 11.94V
+* before D912 (after R911): 5.77V
+* RTC Vdd: 5.21V (after D912, Machine Powered ON)
+* RTC Vdd: 2.78V (Machine Powered OFF, RTC powered only by battery)
 
 <a href="images/howto_amiga_a501/a501_pic18.jpg">
 <img src="images/howto_amiga_a501/a501_pic18.jpg" width="202" height="151">
@@ -88,5 +97,7 @@ RTC Vdd: 2.78V (Machine Powered OFF, RTC only powered by battery)
 <a href="images/howto_amiga_a501/a501_pic22.jpg">
 <img src="images/howto_amiga_a501/a501_pic22.jpg" width="202" height="151">
 </a>
+
+***
 
 That's all folks
