@@ -1,0 +1,3 @@
+How to fix and use a 3V lithium coin cell battery with an old A501 Amiga expansion memory
+
+more to come here...
