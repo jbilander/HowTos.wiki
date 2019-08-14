@@ -8,7 +8,7 @@ Remove affected components, desolder, and clean board with Isopropanol (a.k.a. I
 
 ***
 
-Since we are going to use a 3V non-rechargeable lithium coin cell battery we need to stop the recharging current from flowing to the coin cell. We do that by replacing the R913 resistor with a _1N4148 DO-35 100V_ diode with the Anode connected to the Battery's positive terminal.
+Since we are going to use a 3V non-rechargeable lithium coin cell battery we need to block the recharging current from flowing to the coin cell. We do that by replacing the R913 resistor with a _1N4148 DO-35 100V_ diode with the Anode connected to the Battery's positive terminal.
 
 ***
 
@@ -75,7 +75,7 @@ Now with the area cleaned up, time to replace with some new fresh components. Ju
 ***
 
 
-Now time to measure we get correct voltages with the new components in place:
+Now time to make sure we get the correct voltages with the new components in place:
 
 * before R911: 11.94V
 * before D912 (after R911): 5.77V
