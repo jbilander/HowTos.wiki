@@ -125,7 +125,7 @@ Removing and replacing capacitors
 
 ***
 
-Final Result:
+Final Result with MC74F139N added to U32:
 
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic22.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic22.jpg" width="202" height="151">
