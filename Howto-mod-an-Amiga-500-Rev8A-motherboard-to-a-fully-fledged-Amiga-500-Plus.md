@@ -50,7 +50,7 @@ Removing all solder from holes and pads using my desolder station ZD-915
 </a>
 
 ***
-Adding the ultra-flat sockets:
+Adding the ultra-flat sockets and DRAM chips (256k x 4 bit):
 
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic10.jpg">
@@ -72,7 +72,21 @@ Adding the ultra-flat sockets:
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic14.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic14.jpg" width="202" height="151">
 </a>
+
+
+***
+Solder pads fixed
+
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg" width="202" height="151">
+</a>
+
+***
+
+Checking keyboard clearance
+
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic16.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic16.jpg" width="202" height="151">
 </a>
