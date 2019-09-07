@@ -48,3 +48,31 @@ Removing all solder from holes and pads
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic9.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic9.jpg" width="202" height="151">
 </a>
+
+***
+Adding the ultra-flat sockets:
+
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic10.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic10.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic11.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic11.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic12.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic12.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic13.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic13.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic14.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic14.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg" width="202" height="151">
+</a>
