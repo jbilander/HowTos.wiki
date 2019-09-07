@@ -77,6 +77,11 @@ Adding the ultra-flat sockets and DRAM chips (256k x 4 bit):
 ***
 Solder pads fixed
 
+* JP2  - bottom 2 pads blobbed together
+* JP3  - top left and top right pad blobbed together, bottom left and bottom right blobbed together
+* JP7A - leave open
+* JP9  - do not touch
+
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic15.jpg" width="202" height="151">
@@ -84,7 +89,7 @@ Solder pads fixed
 
 ***
 
-Checking keyboard clearance
+keyboard clearance, check!
 
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic16.jpg">
