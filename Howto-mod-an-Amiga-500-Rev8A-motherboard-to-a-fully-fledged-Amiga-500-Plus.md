@@ -95,3 +95,42 @@ keyboard clearance, check!
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic16.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic16.jpg" width="202" height="151">
 </a>
+
+
+***
+
+Removing and replacing capacitors
+
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic17.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic17.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic18.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic18.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic19.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic19.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic20.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic20.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic21.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic21.jpg" width="202" height="151">
+</a>
+
+
+***
+
+Final Result:
+
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic22.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic22.jpg" width="202" height="151">
+</a>
+</a>
+<a href="images/howto_amiga_500_to_500plus/a500_plus_pic23.jpg">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic23.jpg" width="202" height="151">
+</a>
