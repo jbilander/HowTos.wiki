@@ -7,8 +7,10 @@ http://eab.abime.net/showthread.php?t=77705
 I will use ultra-flat dip-20 sockets for the four empty onboard RAM positions, and one dip-18 socket for U32 (doesn't need to be ultra-flat but mine was). The reason for the four ultra-flats is for the RAMs to clear the A500 keyboard.
 
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic1.jpg">
-<img src="images/howto_amiga_500_to_500plus/a500_plus_pic1.jpg" width="202" height="151">
+<img src="images/howto_amiga_500_to_500plus/a500_plus_pic1.jpg" width="151" height="202">
 </a>
+
+***
 
 The untouched board looked like this:
 
@@ -22,7 +24,10 @@ The untouched board looked like this:
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic4.jpg" width="246" height="185">
 
 
-First I removed all solder from holes and pads
+***
+
+
+Removing all solder from holes and pads
 
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic5.jpg">
