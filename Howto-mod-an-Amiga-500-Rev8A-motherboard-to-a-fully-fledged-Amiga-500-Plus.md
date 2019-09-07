@@ -27,7 +27,7 @@ The untouched board looked like this:
 ***
 
 
-Removing all solder from holes and pads
+Removing all solder from holes and pads using my desolder station ZD-915
 
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic5.jpg">
