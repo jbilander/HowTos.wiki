@@ -40,6 +40,10 @@ How to make your own Amiga db23 to vga-adapter
 
 ***
 
+Connection diagram:
+
+A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HV-Sync signals and a .01 uF ceramic decoupling cap between +5V and ground at the chip power supply pin.
+
       DB23                                VGA HDD15
 
       Red    (Pin 3)  ------------------- Red        (Pin 1)
@@ -64,8 +68,32 @@ How to make your own Amiga db23 to vga-adapter
 
 ***
 
-Since db23 d-sub female connectors are very rare by now I will use a cheap db25 and cut it down to a 23 with a hacksaw.
+Since db23 d-sub female connectors are very rare, I will use a cheap d-sub db25 and cut it down to a 23 with a hacksaw.
 
+<a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic1.jpg">
+<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic1.jpg" width="202" height="152">
+</a>
+
+Cut out a piece of a prototype board and solder on a decoupling capacitor .01 uF = 10nF 
+I'm using a 16VDC 0402 here which is very small...You sneeze and it's gone forever!...You can use a 0603 or 0805 just as well if you find it easier to solder.
+
+<a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic2.jpg">
+<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic2.jpg" width="202" height="152">
+</a>
+
+A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals. I used a M74HCT14B1R connected as follows. Unused inputs are not left floating but rather connected to the +5V here.
+
+<a href="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg">
+<img src="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg" width="300" height="168">
+</a>
+
+<a href="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT14B.jpg">
+<img src="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT14B.jpg" width="303" height="281">
+</a>
+
+<a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic3.jpg">
+<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic3.jpg" width="202" height="152">
+</a>
 
 ***
 
