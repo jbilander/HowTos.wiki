@@ -42,7 +42,7 @@ How to make your own Amiga db23 to vga-adapter
 
 Connection diagram:
 
-A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HV-Sync signals and a .01 uF ceramic decoupling cap between +5V and ground at the chip power supply pin.
+A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HV-Sync signals and a .01 uF ceramic decoupling cap between +5V and ground near the chip power supply pin.
 
       DB23                                VGA HDD15
 
