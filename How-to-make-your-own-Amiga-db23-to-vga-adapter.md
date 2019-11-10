@@ -76,7 +76,7 @@ Since db23 d-sub female connectors are very rare, I will use a cheap d-sub db25 
 
 ***
 
-Cut out a piece of a prototype board and solder on a decoupling capacitor .01 uF = 10nF <br />
+Cut out a piece from a prototype board and solder on a decoupling capacitor .01 uF = 10nF <br />
 I'm using a 16VDC 0402 here which is very small...You sneeze and it's gone forever!...You can use a 0603 or 0805 just as well if you find it easier to solder.
 
 <a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic2.jpg">
