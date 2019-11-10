@@ -35,7 +35,7 @@ How to make your own Amiga db23 to vga-adapter
      14  VSync Vertical sync
 
 <a href="images/howto_amiga_diy_vga_adapter/300px-VGA_Port.png">
-<img src="images/howto_amiga_diy_vga_adapter/300px-VGA_Port.pngg" width="300" height="147">
+<img src="images/howto_amiga_diy_vga_adapter/300px-VGA_Port.png" width="300" height="147">
 </a>
 
 ***
@@ -61,6 +61,8 @@ How to make your own Amiga db23 to vga-adapter
 
       +5V    (Pin 23) ------------------- Power supply for
                                           inverter or buffer chip.
+
+***
 
 Since db23 d-sub female connectors are very rare by now I will use a cheap db25 and cut it down to a 23 with a hacksaw.
 
