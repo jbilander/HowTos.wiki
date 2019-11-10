@@ -14,3 +14,4 @@ Welcome to the HowTos wiki!
 * [How to split and get both RGBHV and RGBS video output from your Amiga simultanously](https://github.com/jbilander/HowTos/wiki/How-to-split-and-get-both-RGBHV-and-RGBS-video-output-from-your-Amiga-simultanously)
 * [How to fix and use a 3V lithium coin cell battery with an old A501 Amiga expansion memory](https://github.com/jbilander/HowTos/wiki/How-to-fix-and-use-a-3V-lithium-coin-cell-battery-with-an-old-A501-Amiga-expansion-memory)
 * [Howto mod an Amiga 500 Rev8A motherboard to a fully fledged Amiga 500+](https://github.com/jbilander/HowTos/wiki/Howto-mod-an-Amiga-500-Rev8A-motherboard-to-a-fully-fledged-Amiga-500-Plus)
+* [How to make your own Amiga db23 to vga adapter](https://github.com/jbilander/HowTos/wiki/How-to-make-your-own-Amiga-db23-to-vga-adapter)
