@@ -74,6 +74,8 @@ Since db23 d-sub female connectors are very rare, I will use a cheap d-sub db25 
 <img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic1.jpg" width="202" height="152">
 </a>
 
+***
+
 Cut out a piece of a prototype board and solder on a decoupling capacitor .01 uF = 10nF 
 I'm using a 16VDC 0402 here which is very small...You sneeze and it's gone forever!...You can use a 0603 or 0805 just as well if you find it easier to solder.
 
@@ -81,10 +83,12 @@ I'm using a 16VDC 0402 here which is very small...You sneeze and it's gone forev
 <img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic2.jpg" width="202" height="152">
 </a>
 
+***
+
 A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals. I used a M74HCT14B1R connected as follows. Unused inputs are not left floating but rather connected to the +5V here.
 
 <a href="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg">
-<img src="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg" width="300" height="168">
+<img src="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg" width="150" height="84">
 </a>
 
 <a href="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT14B.jpg">
