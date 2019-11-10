@@ -22,14 +22,14 @@ The untouched board looked like this:
 </a>
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic4.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic4.jpg" width="246" height="185">
-
+</a>
 
 ***
 
 
 Removing all solder from holes and pads using my desolder station ZD-915
 
-</a>
+
 <a href="images/howto_amiga_500_to_500plus/a500_plus_pic5.jpg">
 <img src="images/howto_amiga_500_to_500plus/a500_plus_pic5.jpg" width="202" height="151">
 </a>
