@@ -131,9 +131,6 @@ A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals.
 <a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic13.jpg">
 <img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic13.jpg" width="202" height="152">
 </a>
-<a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic14.jpg">
-<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic14.jpg" width="202" height="152">
-</a>
 <a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic15.jpg">
 <img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic15.jpg" width="202" height="152">
 </a>
