@@ -85,7 +85,7 @@ I'm using a 16VDC 0402 here which is very small...You sneeze and it's gone forev
 
 ***
 
-A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals. I used a M74HCT14B1R connected as follows. Unused inputs are not left floating but rather connected to the +5V here.
+A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals. I used a _M74HCT14B1R_ connected as follows. Unused inputs are not left floating but rather connected to the +5V here.
 
 <a href="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg">
 <img src="images/howto_amiga_diy_vga_adapter/Hex_Schmitt_Trigger_Inverter_74HCT.jpg" width="150" height="84">
@@ -96,7 +96,7 @@ A Hex Schmitt Trigger Inverter (74HCT) is used for buffering the HVSync signals.
 </a>
 
 <a href="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic3.jpg">
-<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic3.jpg" width="202" height="152">
+<img src="images/howto_amiga_diy_vga_adapter/Amiga_DIY_db23_to_vga_adapter_pic3.jpg" width="152" height="114">
 </a>
 
 ***
