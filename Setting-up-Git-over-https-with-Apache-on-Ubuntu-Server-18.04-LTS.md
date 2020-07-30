@@ -234,11 +234,9 @@ Now let's access and clone this repo from a client over https. I will do this fr
     >>Password dialog window here<<
     warning: You appear to have cloned an empty repository.
 
-I used another name here, _myProjectA_, for the client folder name just for instructional purposes. This folder is automatically created by git. If you want the same name as on the server-side just leave it out in the clone command. Please note, if you are using a self-signed-certificate you can ignore any warning with this config-setting on the client side:
+I used another name here, _myProjectA_, for the client folder name just for instructional purposes. This folder is automatically created by git. If you want the same name as on the server-side just leave it out in the clone command. Please note, if you are using a self-signed-certificate you can ignore any warning with below config-setting on the client side, however turning off ssl-verification is a security risk and not recommended. Rather you should add your self-signed certificate to the trust store, I will not show how to do that here though.
 
     $ git config --global http.sslVerify false
-
-Maybe even better you can add your certificate to your trust store. I will not show how to do that here though.
 
 Let’s try to add a new file and commit and push to the server repo:
 
