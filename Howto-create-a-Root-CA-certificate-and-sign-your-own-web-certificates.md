@@ -123,3 +123,78 @@ A challenge password []:
 An optional company name []:
 root@apollo:/etc/ssl/private#
 ```
+
+6. Sign our CSR (localhost.csr) with the root CA certificate and its private key, and output a certificate:
+
+`root@apollo:/etc/ssl/private# openssl x509 -req -CA ../certs/myCA.pem -CAkey myCA.key -in localhost.csr -out localhost.crt -days 730 -CAcreateserial`
+
+```
+Signature ok
+subject=C = SE, ST = Stockholm, L = Stockholm, O = Local AB, OU = Local Section, CN = localhost, emailAddress = certs@localhost
+Getting CA Private Key
+Enter pass phrase for myCA.key:
+root@apollo:/etc/ssl/private# ls -al
+total 32
+drwx--x--- 2 root ssl-cert    7 Dec 27 11:44 .
+drwxr-xr-x 4 root root        5 Nov  2 20:27 ..
+-rw-r--r-- 1 root root     1367 Dec 27 11:44 localhost.crt
+-rw-r--r-- 1 root root     1066 Dec 27 11:23 localhost.csr
+-rw------- 1 root root     1675 Dec 27 11:05 localhost.key
+-rw------- 1 root root     1743 Dec 27 10:11 myCA.key
+-rw-r----- 1 root ssl-cert 1708 Nov 28  2018 ssl-cert-snakeoil.key
+root@apollo:/etc/ssl/private#
+```
+
+7. Copy over your certs and the localhost key to your server host.
+
+`root@apollo:/etc/ssl/private# mkdir /home/jbilander/certs`<br />
+`root@apollo:/etc/ssl/private# cp localhost.key localhost.crt ../certs/myCA.pem /home/jbilander/certs/`<br />
+`root@apollo:/etc/ssl/private# cd /home/jbilander/certs/`<br />
+`root@apollo:~/certs# ls -al`<br />
+
+```
+total 23
+drwxr-xr-x  2 root      root         5 Dec 27 11:54 .
+drwxr-xr-x 16 jbilander jbilander   46 Dec 27 11:54 ..
+-rw-r--r--  1 root      root      1367 Dec 27 11:54 localhost.crt
+-rw-------  1 root      root      1675 Dec 27 11:54 localhost.key
+-rw-r--r--  1 root      root      1513 Dec 27 11:54 myCA.pem
+```
+
+Set your user to be the owner of the files so you can access and copy them with scp.
+
+
+`root@apollo:~/certs# chown jbilander:jbilander *`<br />
+`root@apollo:~/certs# ls -al`<br />
+
+```
+total 23
+drwxr-xr-x  2 root      root         5 Dec 27 11:54 .
+drwxr-xr-x 16 jbilander jbilander   46 Dec 27 11:54 ..
+-rw-r--r--  1 jbilander jbilander 1367 Dec 27 11:54 localhost.crt
+-rw-------  1 jbilander jbilander 1675 Dec 27 11:54 localhost.key
+-rw-r--r--  1 jbilander jbilander 1513 Dec 27 11:54 myCA.pem
+root@apollo:~/certs#
+```
+<img src="https://user-images.githubusercontent.com/1673918/209683112-4bc0d6f5-f570-4369-b6f6-846352e045b5.jpg" width="1289" height="266">
+Using WinSCP to copy the files to a Windows machine (requires SSH-server to be running on the linux box)
+<br />
+<br />
+<br />
+Install the Root Certificate in your browser, e.g. for firefox:
+<br />
+<br />
+Procedure:
+
+```
+
+   Open the browser.
+   Click the Open menu button in the upper right corner.
+   Choose Options.
+   Open Privacy & Security tab.
+   Scroll down till Certificates section.
+   Click View Certificates… button.
+   In Certificate Manager window click on Import… ...
+   Navigate to the folder where the downloaded myCA.pem certificate is stored.
+
+```
