@@ -198,3 +198,5 @@ Procedure:
    Navigate to the folder where the downloaded myCA.pem certificate is stored.
 
 ```
+
+![import_root_ca_to_firefox](https://user-images.githubusercontent.com/1673918/209685271-6fac400d-f08e-4f23-82e4-9ac3df07dc3f.jpg)
