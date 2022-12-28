@@ -1,5 +1,6 @@
 Welcome to the HowTos wiki!
 
+* [Howto create a Root CA certificate and sign your own web certificates](https://github.com/jbilander/HowTos/wiki/Howto-create-a-Root-CA-certificate-and-sign-your-own-web-certificates)
 * [How to setup LAMP on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-setup-LAMP-on-Ubuntu-18.04-LTS)
 * [Clean Install Ubuntu 18.04 LTS on ZFS mirror as root filesystem](https://github.com/jbilander/HowTos/wiki/Clean-Install-Ubuntu-18.04-LTS-on-ZFS-mirror-as-root-filesystem)
 * [How to change timezone on Ubuntu 18.04 LTS](https://github.com/jbilander/HowTos/wiki/How-to-change-timezone-on-Ubuntu-18.04-LTS)
