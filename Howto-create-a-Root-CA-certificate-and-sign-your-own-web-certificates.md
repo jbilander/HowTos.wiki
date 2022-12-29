@@ -198,7 +198,7 @@ drwxr-xr-x 4 root root        5 Nov  2 20:27 ..
 root@apollo:/etc/ssl/private#
 ```
 
-6. Now create a configuration file called `custom_openssl.cnf` that we will use when signing the CSR. Use Vim or Nano editor and put the content below in it... (change domain-names and IPs to whatever you want here):
+7. Now create a configuration file called `custom_openssl.cnf` that we will use when signing the CSR. Use Vim or Nano editor and put the content below in it... (change domain-names and IPs to whatever you want here):
 
 `root@apollo:/etc/ssl/private# more custom_openssl.cnf`
 
@@ -218,7 +218,7 @@ IP.2   = 192.168.1.19
 IP.3   = 192.168.1.20
 ```
 
-7. Now Sign the CSR with your Root CA cert:
+8. Now Sign the CSR with your Root CA cert:
 
 `root@apollo:/etc/ssl/private# openssl x509 -req -CA ../certs/myCA.pem -CAkey myCA.key -in certificate.csr -out certificate.crt -days 730 -CAcreateserial -extfile custom_openssl.cnf`
 
