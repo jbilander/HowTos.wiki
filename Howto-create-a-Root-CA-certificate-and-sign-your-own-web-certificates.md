@@ -364,9 +364,20 @@ Add Root CA cert to Windows using certmgr.msc:
 
 ![install_trusted_root_ca_step6](https://user-images.githubusercontent.com/1673918/209813256-6a87a62a-c43f-4cae-a081-d5961ba3a503.jpg)
 
-Add Root CA to your Python installation in Windows (this requires that you have copied the certs and key to this folder first):
+You can also add the Root CA cert to your Python installation (this requires that you have copied the certs and key to this folder first):
 
-![add_ca_cert_to_python](https://user-images.githubusercontent.com/1673918/209813326-9fb78ca9-f398-4e9f-9577-5457bd57268b.jpg)
+```
+(DjangoEnv) C:\Users\Jorgen\Projects\Django2022.3\first_project>python
+Python 3.6.13 |Anaconda, Inc.| (default, Mar 16 2021, 11:37:27) [MSC v.1916 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import certifi
+>>> certifi.where()
+'C:\\Users\\Jorgen\\AppData\\Local\\conda\\conda\\envs\\DjangoEnv\\lib\\site-packages\\certifi\\cacert.pem'
+>>> exit()
+
+(DjangoEnv) C:\Users\Jorgen\Projects\Django2022.3\first_project>type myCA.pem >> c:\Users\Jorgen\AppData\Local\conda\conda\envs\DjangoEnv\Lib\site-packages\certifi\cacert.pem
+```
+
 
 You can now start for example Django dev server by using the certificate and key this way:
 
